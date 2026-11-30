@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-11-23",
+  "generated": "2026-11-30",
   "chair": "anthropic",
   "health": {
     "engines": [
@@ -8,7 +8,7 @@
       "bom-ladder"
     ],
     "leads": 13,
-    "suppressed": 6,
+    "suppressed": 5,
     "candidates": 13,
     "proposals": 0,
     "errors": 0
@@ -16,29 +16,47 @@
   "candidates": [],
   "considered": [
     {
-      "id": "scout-large-industrial-gas-turbines",
+      "id": "scout-large-power-transformers",
       "tickers": [
-        "WWD"
+        "SIE",
+        "SGRE",
+        "NMGX",
+        "SPXC",
+        "AMSC"
       ],
       "engine": "bom-ladder",
-      "reason": "CRO veto: HALLUCINATION + OVER-REACH: Ticker 'WWD' (Woodward Inc.) makes fuel systems and controls — it is NOT a large industrial gas turbine OEM or qualified large-frame forging supplier. Zero filing excerpts support the thesis. Misattributed ticker is an automatic veto."
+      "reason": "low committee confidence (0.28)"
     },
     {
-      "id": "scout-high-voltage-generator-step-up-transformers",
+      "id": "scout-gas-turbine-hot-section-components",
       "tickers": [
-        "HTIEF",
-        "SPXC"
+        "HWM"
       ],
       "engine": "bom-ladder",
-      "reason": "low committee confidence (0.21)"
+      "reason": "low committee confidence (0.33)"
     },
     {
       "id": "scout-grain-oriented-electrical-steel",
       "tickers": [
-        "NUE",
-        "CLF",
         "ATI",
         "X"
+      ],
+      "engine": "bom-ladder",
+      "reason": "low committee confidence (0.31)"
+    },
+    {
+      "id": "scout-single-crystal-turbine-blades",
+      "tickers": [
+        "HWM",
+        "TDG"
+      ],
+      "engine": "bom-ladder",
+      "reason": "below threshold after legibility penalty (0.3, already-legible)"
+    },
+    {
+      "id": "scout-high-voltage-power-transformers",
+      "tickers": [
+        "GE"
       ],
       "engine": "bom-ladder",
       "reason": "low committee confidence (0.28)"
@@ -46,31 +64,12 @@
     {
       "id": "scout-medium-voltage-switchgear",
       "tickers": [
-        "ABB",
-        "SGBAF"
+        "POWL",
+        "PPSI",
+        "SLNG"
       ],
       "engine": "bom-ladder",
-      "reason": "low committee confidence (0.36)"
-    },
-    {
-      "id": "scout-power-transformer-cores-amorphous-goes-wound-cores",
-      "tickers": [
-        "CLF",
-        "TKAMY"
-      ],
-      "engine": "bom-ladder",
-      "reason": "low committee confidence (0.36)"
-    },
-    {
-      "id": "scout-grain-oriented-electrical-steel",
-      "tickers": [
-        "NUE",
-        "STLD",
-        "ATI",
-        "X"
-      ],
-      "engine": "bom-ladder",
-      "reason": "low committee confidence (0.28)"
+      "reason": "low committee confidence (0.27)"
     }
   ]
 }

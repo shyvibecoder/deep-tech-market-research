@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "seen": {
     "scout-hyster-yale-materials-handling-inc-supply-constraint": {
       "status": "rejected",
@@ -34,8 +34,8 @@
     },
     "scout-grain-oriented-electrical-steel": {
       "status": "rejected",
-      "evidence_hash": "*grain-oriented electrical steel**|ati|nue|stld|x",
-      "updated": "2026-11-23"
+      "evidence_hash": "*grain-oriented electrical steel**|ati|x",
+      "updated": "2026-11-30"
     },
     "scout-large-power-transformer-forgings": {
       "status": "rejected",
@@ -49,8 +49,8 @@
     },
     "scout-single-crystal-turbine-blades": {
       "status": "rejected",
-      "evidence_hash": "*single-crystal turbine blades**",
-      "updated": "2026-11-02"
+      "evidence_hash": "*single-crystal turbine blades**|hwm|tdg",
+      "updated": "2026-11-30"
     },
     "scout-turbine-grade-nickel-superalloy-forgings": {
       "status": "rejected",
@@ -59,8 +59,8 @@
     },
     "scout-large-power-transformers": {
       "status": "rejected",
-      "evidence_hash": "*large power transformers**|amsc|nmgx|spxc",
-      "updated": "2026-10-19"
+      "evidence_hash": "*large power transformers**|amsc|nmgx|sgre|sie|spxc",
+      "updated": "2026-11-30"
     },
     "scout-gas-turbine-hot-section-blades": {
       "status": "rejected",
@@ -84,8 +84,8 @@
     },
     "scout-high-voltage-power-transformers": {
       "status": "rejected",
-      "evidence_hash": "*high-voltage power transformers**|ge|hbte|spxc",
-      "updated": "2026-10-26"
+      "evidence_hash": "*high-voltage power transformers**|ge",
+      "updated": "2026-11-30"
     },
     "scout-advanced-rotor-forgings": {
       "status": "rejected",
@@ -109,8 +109,8 @@
     },
     "scout-gas-turbine-hot-section-components": {
       "status": "rejected",
-      "evidence_hash": "*gas turbine hot-section components**",
-      "updated": "2026-11-16"
+      "evidence_hash": "*gas turbine hot-section components**|hwm",
+      "updated": "2026-11-30"
     },
     "scout-vacuum-grade-nickel-superalloy": {
       "status": "rejected",
@@ -154,8 +154,8 @@
     },
     "scout-medium-voltage-switchgear": {
       "status": "rejected",
-      "evidence_hash": "*medium-voltage switchgear**|abb|sgbaf",
-      "updated": "2026-11-23"
+      "evidence_hash": "*medium-voltage switchgear**|powl|ppsi|slng",
+      "updated": "2026-11-30"
     },
     "scout-heavy-duty-gas-turbine-blades": {
       "status": "rejected",

@@ -1,75 +1,76 @@
 {
   "schema_version": 1,
-  "generated": "2026-11-30",
+  "generated": "2026-12-07",
   "chair": "anthropic",
   "health": {
     "engines": [
       "constraint-shadow",
       "bom-ladder"
     ],
-    "leads": 13,
-    "suppressed": 5,
-    "candidates": 13,
+    "leads": 14,
+    "suppressed": 6,
+    "candidates": 14,
     "proposals": 0,
     "errors": 0
   },
   "candidates": [],
   "considered": [
     {
-      "id": "scout-large-power-transformers",
+      "id": "scout-high-voltage-generator-step-up-transformers",
       "tickers": [
-        "SIE",
-        "SGRE",
-        "NMGX",
-        "SPXC",
-        "AMSC"
+        "HTEC",
+        "SPXC"
       ],
       "engine": "bom-ladder",
       "reason": "low committee confidence (0.28)"
     },
     {
-      "id": "scout-gas-turbine-hot-section-components",
+      "id": "scout-grain-oriented-electrical-steel",
       "tickers": [
-        "HWM"
+        "NUE",
+        "STLD",
+        "ATI",
+        "X"
       ],
       "engine": "bom-ladder",
       "reason": "low committee confidence (0.33)"
     },
     {
-      "id": "scout-grain-oriented-electrical-steel",
+      "id": "scout-large-transformer-bushings",
       "tickers": [
-        "ATI",
-        "X"
+        "HITEY"
       ],
       "engine": "bom-ladder",
-      "reason": "low committee confidence (0.31)"
-    },
-    {
-      "id": "scout-single-crystal-turbine-blades",
-      "tickers": [
-        "HWM",
-        "TDG"
-      ],
-      "engine": "bom-ladder",
-      "reason": "below threshold after legibility penalty (0.3, already-legible)"
-    },
-    {
-      "id": "scout-high-voltage-power-transformers",
-      "tickers": [
-        "GE"
-      ],
-      "engine": "bom-ladder",
-      "reason": "low committee confidence (0.28)"
+      "reason": "low committee confidence (0.33)"
     },
     {
       "id": "scout-medium-voltage-switchgear",
       "tickers": [
+        "ABB",
         "POWL",
         "PPSI",
         "SLNG"
       ],
       "engine": "bom-ladder",
-      "reason": "low committee confidence (0.27)"
+      "reason": "low committee confidence (0.23)"
+    },
+    {
+      "id": "scout-power-transformer-large-dry-type-liquid-filled",
+      "tickers": [
+        "HSC",
+        "SPXC",
+        "DIOD"
+      ],
+      "engine": "bom-ladder",
+      "reason": "low committee confidence (0.38)"
+    },
+    {
+      "id": "scout-hvdc-converter-transformers",
+      "tickers": [
+        "HTGE"
+      ],
+      "engine": "bom-ladder",
+      "reason": "low committee confidence (0.36)"
     }
   ]
 }

@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-07",
+  "generated": "2026-12-15",
   "chair": "anthropic",
   "health": {
     "engines": [
       "constraint-shadow",
       "bom-ladder"
     ],
-    "leads": 14,
-    "suppressed": 6,
-    "candidates": 14,
+    "leads": 13,
+    "suppressed": 4,
+    "candidates": 13,
     "proposals": 0,
     "errors": 0
   },
@@ -17,60 +17,49 @@
   "considered": [
     {
       "id": "scout-high-voltage-generator-step-up-transformers",
-      "tickers": [
-        "HTEC",
-        "SPXC"
-      ],
+      "tickers": [],
       "engine": "bom-ladder",
-      "reason": "low committee confidence (0.28)"
+      "reason": "below threshold after CRO (0.34)"
     },
     {
       "id": "scout-grain-oriented-electrical-steel",
       "tickers": [
-        "NUE",
-        "STLD",
         "ATI",
         "X"
       ],
       "engine": "bom-ladder",
-      "reason": "low committee confidence (0.33)"
+      "reason": "CRO veto: HALLUCINATION: Tickers ATI (Allegheny Technologies) and X (U.S. Steel) are not GOES producers. CLF/AK Steel is the U.S. GOES mill; NUE produces commodity steel, not GOES. Citing ATI/X as GOES proxies is a material misattribution — automatic veto per hallucination rule."
     },
     {
-      "id": "scout-large-transformer-bushings",
+      "id": "scout-high-voltage-bushings",
       "tickers": [
-        "HITEY"
-      ],
-      "engine": "bom-ladder",
-      "reason": "low committee confidence (0.33)"
-    },
-    {
-      "id": "scout-medium-voltage-switchgear",
-      "tickers": [
-        "ABB",
-        "POWL",
+        "HIEEQ",
+        "HUBB",
         "PPSI",
-        "SLNG"
+        "TXNM"
       ],
       "engine": "bom-ladder",
-      "reason": "low committee confidence (0.23)"
+      "reason": "low committee confidence (0.33)"
     },
     {
-      "id": "scout-power-transformer-large-dry-type-liquid-filled",
-      "tickers": [
-        "HSC",
-        "SPXC",
-        "DIOD"
-      ],
+      "id": "scout-single-crystal-turbine-blades",
+      "tickers": [],
       "engine": "bom-ladder",
-      "reason": "low committee confidence (0.38)"
+      "reason": "low committee confidence (0.18)"
     },
     {
-      "id": "scout-hvdc-converter-transformers",
+      "id": "scout-large-industrial-forgings",
+      "tickers": [],
+      "engine": "bom-ladder",
+      "reason": "low committee confidence (0.33)"
+    },
+    {
+      "id": "scout-utility-class-power-transformers",
       "tickers": [
-        "HTGE"
+        "AMSC"
       ],
       "engine": "bom-ladder",
-      "reason": "low committee confidence (0.36)"
+      "reason": "low committee confidence (0.28)"
     }
   ]
 }

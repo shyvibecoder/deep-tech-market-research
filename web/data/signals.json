@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "scanned_at": "2026-12-15T10:57:40.230Z",
+  "scanned_at": "2026-12-16T06:32:38.307Z",
   "source": "scripts/scan.mjs",
   "universe_count": 64,
   "quotes": {
@@ -572,7 +572,7 @@
         "revenue_yoy": 0.101,
         "net_margin": -0.383
       },
-      "rel_strength": 0.1473
+      "rel_strength": 0.1135
     },
     "LEU": {
       "ticker": "LEU",
@@ -741,19 +741,19 @@
       "technicals_src": "db",
       "crowding": 51,
       "valuation": {
-        "pe": 39.05,
+        "pe": 38.75,
         "sources": [
           "edgar",
           "tiingo"
         ],
         "n": 2,
-        "spread": 0.0077,
+        "spread": 0.0232,
         "ok": true,
         "single_source": false,
         "revenue_yoy": 0.06,
         "net_margin": 0.285,
         "tag": "rich",
-        "label": "rich (39.05x trailing · 1.54× peers)"
+        "label": "rich (38.75x trailing · 1.53× peers)"
       }
     },
     "WMT": {
@@ -794,19 +794,19 @@
       "technicals_src": "db",
       "crowding": 35,
       "valuation": {
-        "pe": 44.75,
+        "pe": 44.3,
         "sources": [
           "edgar",
           "tiingo"
         ],
         "n": 2,
-        "spread": 0.0827,
+        "spread": 0.0632,
         "ok": true,
         "single_source": false,
         "revenue_yoy": 0.047,
         "net_margin": 0.031,
         "tag": "rich",
-        "label": "rich (44.75x trailing · 1.76× peers)"
+        "label": "rich (44.3x trailing · 1.74× peers)"
       }
     },
     "KO": {
@@ -847,19 +847,19 @@
       "technicals_src": "db",
       "crowding": 66,
       "valuation": {
-        "pe": 26.25,
+        "pe": 26.2,
         "sources": [
           "edgar",
           "tiingo"
         ],
         "n": 2,
-        "spread": 0.0952,
+        "spread": 0.0916,
         "ok": true,
         "single_source": false,
         "revenue_yoy": 0.019,
         "net_margin": 0.273,
         "tag": "fair",
-        "label": "fair (26.25x trailing · 1.03× peers)"
+        "label": "fair (26.2x trailing · 1.03× peers)"
       }
     },
     "PEP": {
@@ -958,7 +958,7 @@
           "tiingo"
         ],
         "n": 2,
-        "spread": 0.7146,
+        "spread": 0.6949,
         "ok": false,
         "single_source": false,
         "revenue_yoy": 0.013,
@@ -1005,19 +1005,19 @@
       "technicals_src": "db",
       "crowding": 60,
       "valuation": {
-        "pe": 24.35,
+        "pe": 24.25,
         "sources": [
           "edgar",
           "tiingo"
         ],
         "n": 2,
-        "spread": 0.0616,
+        "spread": 0.0536,
         "ok": true,
         "single_source": false,
         "revenue_yoy": 0.033,
         "net_margin": 0.184,
         "tag": "fair",
-        "label": "fair (24.35x trailing · 0.96× peers)"
+        "label": "fair (24.25x trailing · 0.95× peers)"
       }
     },
     "VST": {
@@ -1256,24 +1256,24 @@
     },
     "PRY.MI": {
       "ticker": "PRY.MI",
-      "price": 100,
-      "high52": 156.899994,
-      "pct_off_high": -0.36265134592675635,
-      "ytd": 0.12088721540925805,
-      "ma50": 109.52760040283204,
-      "ma200": 122.3738534559668,
-      "ma20": 104.52750053405764,
-      "pct_vs_ma50": -0.08698812324738635,
-      "pct_vs_ma200": -0.18283197614609295,
+      "price": 103.75,
+      "high52": 156.89999389648438,
+      "pct_off_high": -0.33875077096274697,
+      "ytd": 0.1543169022076776,
+      "ma50": 107.88960021972656,
+      "ma200": 122.68100021362305,
+      "ma20": 103.8875,
+      "pct_vs_ma50": -0.03836885308033308,
+      "pct_vs_ma200": -0.15431077494199355,
       "above_ma200": false,
       "above_ma20": false,
-      "asof": "2026-12-15",
-      "mom_12m": 0.1720025972046355,
-      "mom_1m": -0.00990099009900991,
-      "rsi_14": 42.6,
-      "rsi_10": 41.3,
-      "vol_3m": 0.535676439268357,
-      "vol_1y": 0.458859284520182,
+      "asof": "2026-12-14",
+      "mom_12m": 0.2330639499952758,
+      "mom_1m": -0.06108597285067874,
+      "rsi_14": 47.8,
+      "rsi_10": 48.4,
+      "vol_3m": 0.5417944751316321,
+      "vol_1y": 0.4628751550725023,
       "currency": "EUR",
       "source": "yahoo",
       "corroboration": {
@@ -1281,38 +1281,37 @@
           "yahoo"
         ],
         "n": 1,
-        "median": 100,
-        "used": 100,
+        "median": 103.75,
+        "used": 103.75,
         "spread": 0,
         "ok": null
       },
       "flags": [
         "single-source (yahoo) — uncorroborated"
       ],
-      "technicals_src": "db",
-      "crowding": 12,
-      "rel_strength": -0.0209
+      "crowding": 15,
+      "rel_strength": -0.0613
     },
     "NEX.PA": {
       "ticker": "NEX.PA",
-      "price": 102.19999694824219,
-      "high52": 164.883209,
-      "pct_off_high": -0.38016734652318546,
-      "ytd": -0.18885502527468936,
-      "ma50": 123.42399932861326,
-      "ma200": 134.38843669930665,
-      "ma20": 120.73999938964842,
-      "pct_vs_ma50": -0.17196009281681685,
-      "pct_vs_ma200": -0.2395179268517418,
+      "price": 104.19999694824219,
+      "high52": 167.89999389648438,
+      "pct_off_high": -0.3793924911487206,
+      "ytd": -0.18784104076594124,
+      "ma50": 122.18999969482422,
+      "ma200": 135.1420000076294,
+      "ma20": 118.34499969482422,
+      "pct_vs_ma50": -0.14722974704569103,
+      "pct_vs_ma200": -0.22895919149961075,
       "above_ma200": false,
       "above_ma20": false,
-      "asof": "2026-12-15",
-      "mom_12m": -0.18504385948756907,
-      "mom_1m": -0.17246966033811995,
-      "rsi_14": 34.8,
-      "rsi_10": 32.4,
-      "vol_3m": 0.6475983703407262,
-      "vol_1y": 0.4476451495202687,
+      "asof": "2026-12-14",
+      "mom_12m": -0.13455153133162268,
+      "mom_1m": -0.20214401164995643,
+      "rsi_14": 36.8,
+      "rsi_10": 34.9,
+      "vol_3m": 0.6373239547322224,
+      "vol_1y": 0.4479843147138795,
       "currency": "EUR",
       "source": "yahoo",
       "corroboration": {
@@ -1320,17 +1319,16 @@
           "yahoo"
         ],
         "n": 1,
-        "median": 102.2,
-        "used": 102.2,
+        "median": 104.2,
+        "used": 104.2,
         "spread": 0,
         "ok": null
       },
       "flags": [
         "single-source (yahoo) — uncorroborated"
       ],
-      "technicals_src": "db",
       "crowding": 0,
-      "rel_strength": -0.0209
+      "rel_strength": -0.0613
     },
     "CCJ": {
       "ticker": "CCJ",
@@ -1529,24 +1527,24 @@
     },
     "LYC": {
       "ticker": "LYC",
-      "price": 14.949999809265137,
+      "price": 15.079999923706055,
       "high52": 22.07,
-      "pct_off_high": -0.32260988630425297,
-      "ytd": 0.22340423971073126,
-      "ma50": 12.75350002288818,
-      "ma200": 16.347575019918214,
-      "ma20": 13.629249954223633,
-      "pct_vs_ma50": 0.17222721468106716,
-      "pct_vs_ma200": -0.08549128595221268,
+      "pct_off_high": -0.3167195322289962,
+      "ytd": 0.23404254694812224,
+      "ma50": 12.77850002288818,
+      "ma200": 16.343125019536743,
+      "ma20": 13.687249946594239,
+      "pct_vs_ma50": 0.1801072032472942,
+      "pct_vs_ma200": -0.07728785616708768,
       "above_ma200": false,
       "above_ma20": true,
-      "asof": "2026-12-15",
-      "mom_12m": 0.10576921666162264,
-      "mom_1m": 0.2144597318974455,
-      "rsi_14": 60.8,
-      "rsi_10": 62.6,
-      "vol_3m": 0.6320016837618609,
-      "vol_1y": 0.5799583995788149,
+      "asof": "2026-12-16",
+      "mom_12m": 0.06047819435344959,
+      "mom_1m": 0.1467680883013942,
+      "rsi_14": 61.6,
+      "rsi_10": 63.7,
+      "vol_3m": 0.625215879335117,
+      "vol_1y": 0.5778366765363455,
       "currency": "AUD",
       "source": "yahoo",
       "corroboration": {
@@ -1554,8 +1552,8 @@
           "yahoo"
         ],
         "n": 1,
-        "median": 14.95,
-        "used": 14.95,
+        "median": 15.08,
+        "used": 15.08,
         "spread": 0,
         "ok": null
       },
@@ -1563,8 +1561,8 @@
         "single-source (yahoo) — uncorroborated"
       ],
       "technicals_src": "db",
-      "crowding": 22,
-      "rel_strength": 0.1473
+      "crowding": 23,
+      "rel_strength": 0.1135
     },
     "WOLF": {
       "ticker": "WOLF",
@@ -1685,24 +1683,24 @@
     },
     "SYR.AX": {
       "ticker": "SYR.AX",
-      "price": 0.061000000685453415,
+      "price": 0.05999999865889549,
       "high52": 0.355,
-      "pct_off_high": -0.8281690121536524,
-      "ytd": -0.8205882332780782,
-      "ma50": 0.06514000043272972,
-      "ma200": 0.11022003979764225,
-      "ma20": 0.06355000063776971,
-      "pct_vs_ma50": -0.06355541479542501,
-      "pct_vs_ma200": -0.44656161622291224,
+      "pct_off_high": -0.830985919270717,
+      "ytd": -0.823529415709131,
+      "ma50": 0.064920000359416,
+      "ma200": 0.10932003979093674,
+      "ma20": 0.06315000038594008,
+      "pct_vs_ma50": -0.07578560802960489,
+      "pct_vs_ma200": -0.4511527916232076,
       "above_ma200": false,
       "above_ma20": false,
-      "asof": "2026-12-15",
-      "mom_12m": -0.7966666643818219,
-      "mom_1m": -0.03174603643901586,
-      "rsi_14": 43,
-      "rsi_10": 42.6,
-      "vol_3m": 0.7096620133873638,
-      "vol_1y": 0.8007856001785757,
+      "asof": "2026-12-16",
+      "mom_12m": -0.8208955263913568,
+      "mom_1m": -0.10447765426371192,
+      "rsi_14": 41.4,
+      "rsi_10": 40.4,
+      "vol_3m": 0.7058032379995274,
+      "vol_1y": 0.7922323853249151,
       "currency": "AUD",
       "source": "yahoo",
       "corroboration": {
@@ -1710,8 +1708,8 @@
           "yahoo"
         ],
         "n": 1,
-        "median": 0.061,
-        "used": 0.061,
+        "median": 0.06,
+        "used": 0.06,
         "spread": 0,
         "ok": null
       },
@@ -1720,7 +1718,7 @@
       ],
       "technicals_src": "db",
       "crowding": 0,
-      "rel_strength": 0.0498
+      "rel_strength": 0.0134
     },
     "NVX": {
       "ticker": "NVX",
@@ -1759,7 +1757,7 @@
       ],
       "technicals_src": "db",
       "crowding": 60,
-      "rel_strength": 0.0498
+      "rel_strength": 0.0134
     },
     "TSM": {
       "ticker": "TSM",
@@ -1923,24 +1921,24 @@
     },
     "6988.T": {
       "ticker": "6988.T",
-      "price": 3614,
+      "price": 3594,
       "high52": 3992.560791,
-      "pct_off_high": -0.09481653776026372,
-      "ytd": -0.019931619468411706,
-      "ma50": 3520.6,
-      "ma200": 3335.0805737349997,
-      "ma20": 3585.6,
-      "pct_vs_ma50": 0.02652956882349602,
-      "pct_vs_ma200": 0.08363199032179149,
+      "pct_off_high": -0.09982585409805972,
+      "ytd": -0.025355351513412196,
+      "ma50": 3528.98,
+      "ma200": 3334.697274175,
+      "ma20": 3586.65,
+      "pct_vs_ma50": 0.01842458727450991,
+      "pct_vs_ma200": 0.07775900014466863,
       "above_ma200": true,
       "above_ma20": true,
-      "asof": "2026-12-15",
-      "mom_12m": -0.0505348531583949,
-      "mom_1m": 0.05610753945061364,
-      "rsi_14": 51.4,
-      "rsi_10": 50.1,
-      "vol_3m": 0.3463403418055809,
-      "vol_1y": 0.3342279408929529,
+      "asof": "2026-12-16",
+      "mom_12m": -0.044098537282507455,
+      "mom_1m": 0.08416289592760173,
+      "rsi_14": 50.2,
+      "rsi_10": 48.5,
+      "vol_3m": 0.3461922184371723,
+      "vol_1y": 0.33405062225143983,
       "currency": "JPY",
       "source": "yahoo",
       "corroboration": {
@@ -1948,8 +1946,8 @@
           "yahoo"
         ],
         "n": 1,
-        "median": 3614,
-        "used": 3614,
+        "median": 3594,
+        "used": 3594,
         "spread": 0,
         "ok": null
       },
@@ -1957,8 +1955,8 @@
         "single-source (yahoo) — uncorroborated"
       ],
       "technicals_src": "db",
-      "crowding": 25,
-      "rel_strength": 0.1264
+      "crowding": 24,
+      "rel_strength": 0.1544
     },
     "VRT": {
       "ticker": "VRT",
@@ -2079,24 +2077,24 @@
     },
     "6324.T": {
       "ticker": "6324.T",
-      "price": 4713,
+      "price": 5413,
       "high52": 8890,
-      "pct_off_high": -0.46985376827896513,
-      "ytd": 0.23037042568178207,
-      "ma50": 5269.16,
-      "ma200": 5500.2193859849995,
-      "ma20": 4431.9,
-      "pct_vs_ma50": -0.10555003074493845,
-      "pct_vs_ma200": -0.1431250884266358,
+      "pct_off_high": -0.39111361079865015,
+      "ytd": 0.41311163042976584,
+      "ma50": 5261.02,
+      "ma200": 5509.00446533,
+      "ma20": 4471.6,
+      "pct_vs_ma50": 0.028887934278904005,
+      "pct_vs_ma200": -0.017426826558988688,
       "above_ma200": false,
       "above_ma20": true,
-      "asof": "2026-12-15",
-      "mom_12m": 0.6219095880737007,
-      "mom_1m": -0.13996350364963506,
-      "rsi_14": 49.8,
-      "rsi_10": 53.2,
-      "vol_3m": 0.7748242639208741,
-      "vol_1y": 0.8320610899803043,
+      "asof": "2026-12-16",
+      "mom_12m": 0.9407542365272072,
+      "mom_1m": 0.04016141429669484,
+      "rsi_14": 60.1,
+      "rsi_10": 66.1,
+      "vol_3m": 0.82399925938115,
+      "vol_1y": 0.8420637480816134,
       "currency": "JPY",
       "source": "yahoo",
       "corroboration": {
@@ -2104,8 +2102,8 @@
           "yahoo"
         ],
         "n": 1,
-        "median": 4713,
-        "used": 4713,
+        "median": 5413,
+        "used": 5413,
         "spread": 0,
         "ok": null
       },
@@ -2113,29 +2111,29 @@
         "single-source (yahoo) — uncorroborated"
       ],
       "technicals_src": "db",
-      "crowding": 23,
-      "rel_strength": -0.0725
+      "crowding": 41,
+      "rel_strength": 0.0563
     },
     "6268.T": {
       "ticker": "6268.T",
-      "price": 3746,
+      "price": 3991,
       "high52": 5820,
-      "pct_off_high": -0.3563573883161512,
-      "ytd": -0.02193211488250653,
-      "ma50": 4211.84,
-      "ma200": 4663.635,
-      "ma20": 3674.55,
-      "pct_vs_ma50": -0.11060249202248901,
-      "pct_vs_ma200": -0.19676389768924887,
+      "pct_off_high": -0.3142611683848797,
+      "ytd": 0.04203655352480418,
+      "ma50": 4201.06,
+      "ma200": 4662.835,
+      "ma20": 3671.35,
+      "pct_vs_ma50": -0.05000166624613797,
+      "pct_vs_ma200": -0.14408294524682946,
       "above_ma200": false,
       "above_ma20": true,
-      "asof": "2026-12-15",
-      "mom_12m": 0.02701875259119868,
-      "mom_1m": -0.145529197080292,
-      "rsi_14": 46.9,
-      "rsi_10": 50.3,
-      "vol_3m": 0.5534799768438022,
-      "vol_1y": 0.5529235073308824,
+      "asof": "2026-12-16",
+      "mom_12m": 0.1272072480678943,
+      "mom_1m": -0.06817651179080086,
+      "rsi_14": 54.4,
+      "rsi_10": 59.9,
+      "vol_3m": 0.568269700448117,
+      "vol_1y": 0.5557088774635951,
       "currency": "JPY",
       "source": "yahoo",
       "corroboration": {
@@ -2143,8 +2141,8 @@
           "yahoo"
         ],
         "n": 1,
-        "median": 3746,
-        "used": 3746,
+        "median": 3991,
+        "used": 3991,
         "spread": 0,
         "ok": null
       },
@@ -2152,8 +2150,8 @@
         "single-source (yahoo) — uncorroborated"
       ],
       "technicals_src": "db",
-      "crowding": 0,
-      "rel_strength": -0.0725
+      "crowding": 4,
+      "rel_strength": 0.0563
     },
     "RKLB": {
       "ticker": "RKLB",
@@ -2196,24 +2194,24 @@
     },
     "OXIG.L": {
       "ticker": "OXIG.L",
-      "price": 2504,
+      "price": 2572,
       "high52": 3302,
-      "pct_off_high": -0.241671714112659,
-      "ytd": 0.21849148418491485,
-      "ma50": 2666.32,
-      "ma200": 2784.151751708984,
-      "ma20": 2544.7,
-      "pct_vs_ma50": -0.06087791412883681,
-      "pct_vs_ma200": -0.10062373630927977,
+      "pct_off_high": -0.22107813446396124,
+      "ytd": 0.25158150851581507,
+      "ma50": 2630.24,
+      "ma200": 2782.385,
+      "ma20": 2546.8,
+      "pct_vs_ma50": -0.022142466086744854,
+      "pct_vs_ma200": -0.07561318796643894,
       "above_ma200": false,
-      "above_ma20": false,
-      "asof": "2026-12-15",
-      "mom_12m": 0.2038461538461538,
-      "mom_1m": 0.02791461412151075,
-      "rsi_14": 45.3,
-      "rsi_10": 44.3,
-      "vol_3m": 0.449639594761358,
-      "vol_1y": 0.3864724345040482,
+      "above_ma20": true,
+      "asof": "2026-12-14",
+      "mom_12m": 0.24552058111380148,
+      "mom_1m": -0.027966742252456545,
+      "rsi_14": 49.1,
+      "rsi_10": 49.3,
+      "vol_3m": 0.44437122724970113,
+      "vol_1y": 0.3923844411172345,
       "currency": "GBp",
       "source": "yahoo",
       "corroboration": {
@@ -2221,17 +2219,16 @@
           "yahoo"
         ],
         "n": 1,
-        "median": 2504,
-        "used": 2504,
+        "median": 2572,
+        "used": 2572,
         "spread": 0,
         "ok": null
       },
       "flags": [
         "single-source (yahoo) — uncorroborated"
       ],
-      "technicals_src": "db",
-      "crowding": 23,
-      "rel_strength": 0.0982
+      "crowding": 30,
+      "rel_strength": 0.0423
     },
     "DHR": {
       "ticker": "DHR",
@@ -2589,7 +2586,7 @@
         "9.01"
       ],
       "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278126000573/e26465_ko-8k.htm",
-      "is_new": true
+      "is_new": false
     },
     {
       "ticker": "JNJ",
@@ -2600,7 +2597,7 @@
         "9.01"
       ],
       "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000221/jnj-20261214.htm",
-      "is_new": true
+      "is_new": false
     },
     {
       "ticker": "CEG",
@@ -2686,9 +2683,9 @@
     },
     {
       "scarcity": "electrons",
-      "title": "Data center joint ventures reshaping digital infrastructure - A&O Shearman",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQktIeHpkQmloM0VZaWFSRWN6dFdEYjIzcGhveHhQcm9kSy1lc0xhUEJvajJqVkF2NEhYVzVDellLdDNOSWN6ZGdTdE1XbDVJd2pUcE9DMHQ4eUx3cWFqUHVzVmhIZk1ldnR2UU84eGdoQlFOZV8tWlFGY0xBQXRzdGRIaHNZZzFNWm1lZFJ1VXphQll4S09iUHZNdG5EemJjYXJHZzh5ZFB0V3JMNnN4SUlOOS1vX2tOUDdsbzBPTVZhU08zd01Xa2pmNkRKRUFuVkNqbzltTVMzTmdRVnJySkdCcw?oc=5",
-      "date": "2026-07-16",
+      "title": "The $4.75 Billion Vertical: Why Google’s Intersect Acquisition Kills the PPA Era - Substack",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9QT2VnaExBVVh0eFJuNEo4NGpOMXYtSG1hblFPUlJORlVNUnlsWGplVUc1VEc3NlRkOU5uTFFaR0NiMlE5ZHhTelJMcXhaTkJwNFVPRzFERGJObmFmWGc5LXhGOHdRakNjWkc1a1B0aUNiS2x5U3ZrWlUtbVQ?oc=5",
+      "date": "2026-05-05",
       "is_new": true
     },
     {
@@ -2700,16 +2697,9 @@
     },
     {
       "scarcity": "transformers",
-      "title": "US power companies scramble to secure equipment as surging data center demand strains supplies - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMm1HbXZMcE1qM19kTnZBekU3cndtX2RnS2xTY1lOOWM2TTdHWUFDdmtXN2x4MnZaSERvZnJpclVNdDkzYXhPQ3pCTmVMeXY2eWs0Ul95d09XaFUyM1hFQW9WQUI0b1RUeXR3eTBmd2VUR202SWN6RjdSam1SRF9MdU9XNmhEVFMzdEx1VXp0NzdkREo2UGVZQmd6Y29RaTNubDVCLUI0T2xMa3ZUc2RJdlp5aTZDZHlIV2pCZ25zR3Y1Vmo0N21weXNpZw?oc=5",
-      "date": "2026-07-09",
-      "is_new": true
-    },
-    {
-      "scarcity": "turbines",
-      "title": "The Gas Turbine Shortage Just Became AI’s Biggest Constraint - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQXprcW5RR1B2bEM4clAwbXNEc1o3eDAtNVgxOUJMME9XenU3TTRmVzZZeHdDTXFzSFQyT1pJa2hQaF8wUjhtd19nX1UyQVRQTWROUktmMjhHcmk0M0xBNTZrUUtnbU5mWmVfR0VJUWo1aGp3a3ZJWnlxRlA1TUxweDZ0bWtUUElqZ0RLcjBVVXVVNk0?oc=5",
-      "date": "2026-08-22",
+      "title": "JPMorgan pegs the U.S. grid fix at $1 trillion. A new study says a transformer shortage could stall it - Fortune",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQklTTnV5S0U1N25QOTlOS1hOSWZqc2JhMDREYzkzQXA0eklndklITXdYbG83dXROblZ1MWZsbGxlNlBrMUs2ODdiSmN1NXRkT01Zc3NrTE9KNGFUN1VaMGo0OFo2MmloQjFSSUpyS1d4eWNmVDhrUk1nRU91TGNHZWpSbnNqNmxORUlZ?oc=5",
+      "date": "2026-11-20",
       "is_new": true
     },
     {
@@ -2720,10 +2710,10 @@
       "is_new": false
     },
     {
-      "scarcity": "electricians",
-      "title": "Data Center Contractor Defaults: Risk Transfer Strategies - For Construction Pros",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZHM4eWVkM2lIMHVGaGdLRUdLcGE4S1RQcS1YaTduRDk4LW5mMlhWcEJxclJURlQzd3o1U3VsQmRuNFZXdWhQckNOWGMzem0wVEM3dUZLSzc4bHEwbExRdTI1b0tEXzNKUl8tbDBGTDhyeXR5Q2FOclJMaHhjNzhKZC1ZV0w0TmkzdlpzX3ZOMUxTZ3hsUi1mdkdFTGs5NFFsLWRabXlOdnpaYV83dW0tQmJneGtYbzRPVHd2OUVIdGZWbEt3SExoTE81THdHaEpjZjNtUUlfeFpucW1mc2J6cDROUVltV3JMMXhiTmFweTZFb0J6ZDJV?oc=5",
-      "date": "2026-12-14",
+      "scarcity": "turbines",
+      "title": "The Gas Turbine Shortage Just Became AI’s Biggest Constraint - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQXprcW5RR1B2bEM4clAwbXNEc1o3eDAtNVgxOUJMME9XenU3TTRmVzZZeHdDTXFzSFQyT1pJa2hQaF8wUjhtd19nX1UyQVRQTWROUktmMjhHcmk0M0xBNTZrUUtnbU5mWmVfR0VJUWo1aGp3a3ZJWnlxRlA1TUxweDZ0bWtUUElqZ0RLcjBVVXVVNk0?oc=5",
+      "date": "2026-08-22",
       "is_new": true
     },
     {
@@ -2731,20 +2721,13 @@
       "title": "Is the US Running Out of People to Build Datacenters? - SemiAnalysis",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9sQk44LUQ0VnN3am03QjRoLVBkaWdJUjRZVjFnZkpWalIxc3hKSEtKd0Zoa25KUVVtUTFzTklqZnd6Ym4wR0Y3R1lyRVpLbWlLQVBZVzJuT0RGUExqdVd4M2FVWmtHWHNpeEFueko1WFQxcDRRQm54cmhERG0?oc=5",
       "date": "2026-12-12",
-      "is_new": true
+      "is_new": false
     },
     {
-      "scarcity": "hvdc",
-      "title": "UK Subsea Transmission Line Using Recycled Copper for High Voltage Cables - TD World",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaklSMlhmV3lvUWk4NGlGZEp5WnI2R2N3V2VEMV9NWXhRYld0bF9VdHJTSWZ2eW5aYTJiWnBsbDFOc203RmIxUUV2Z0dvUEg4TFpWYUVIakZRMlFDd2FPV3htbUJtOUlaMDZDMGFpemF4ZVZQS2F2eDUyLV9XdThkVlcyZDFiZlo0WjZqQUdVV3lTeldkNG9yUXplYTRWTGU0dk94cDZma2FYMDg2OUE1QTQ3RU51QXN0VzVJRXhBQXQ0MDhvbkxyMGE0dw?oc=5",
-      "date": "2026-07-01",
-      "is_new": true
-    },
-    {
-      "scarcity": "hvdc",
-      "title": "Van Oord and Sumitomo consortium sign long-term HVDC framework agreement with SSEN Transmission - Van Oord",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ2o5WHM2ZlE0WlNnY2ctRENwZjVrbGczUzJqTUZBWkhBa0IyUUpwWFFBVXFUQm1GTG4xTGN2RW1BNEFTUnN2dlo5MVowMnBUSkJIbHFHSFJ2VWtVLWhUTXp3SE12TXpOYmhtdW1wZ2xyR0FGcW0zaU1HZDl2RkllWHpmUktFQmx2eTdpREdTS2JMdWJKSXpHSmpBZlhhSUlNT1FvNXNUQ0hMUl9uQldCcHFpRDBhaUp0RWI4M3QtTGFTMFZw?oc=5",
-      "date": "2026-11-26",
+      "scarcity": "electricians",
+      "title": "Data Center Contractor Defaults: Risk Transfer Strategies - For Construction Pros",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZHM4eWVkM2lIMHVGaGdLRUdLcGE4S1RQcS1YaTduRDk4LW5mMlhWcEJxclJURlQzd3o1U3VsQmRuNFZXdWhQckNOWGMzem0wVEM3dUZLSzc4bHEwbExRdTI1b0tEXzNKUl8tbDBGTDhyeXR5Q2FOclJMaHhjNzhKZC1ZV0w0TmkzdlpzX3ZOMUxTZ3hsUi1mdkdFTGs5NFFsLWRabXlOdnpaYV83dW0tQmJneGtYbzRPVHd2OUVIdGZWbEt3SExoTE81THdHaEpjZjNtUUlfeFpucW1mc2J6cDROUVltV3JMMXhiTmFweTZFb0J6ZDJV?oc=5",
+      "date": "2026-12-14",
       "is_new": false
     },
     {
@@ -2763,44 +2746,16 @@
     },
     {
       "scarcity": "uranium",
-      "title": "Uranium's Newest Upswing About More Than Prices - Nuclear Fuel Market May Be Entering New Phase - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeURXb2s1SlRLNmxTZkN6TzEtWEZLc09WLUljZUtYZG1IUzZrWEFUYkhYRmE0MlVPNjlQb2FRNlluaklsR3JGRFhaRUJKNDBvX0c1NDQwM0RnbVh5VjN4WklRdTctQ0lIZW1weXJoa1dGRXNwN21GNHVnV1dvelExQk9RUDlQZEVNa2JZaXEtcGxGMkM4TVBncG9NOVRYTEJHZ0pydWdGa3N4bjlUTktLY1hLeFdMck1zLTd0YVlReEhUVDFFcTBacmp6eWpoZkg3cWhaUFNtUkt0bk9uNVhn?oc=5",
-      "date": "2026-12-10",
-      "is_new": false
-    },
-    {
-      "scarcity": "uranium",
       "title": "Uranium Contract Price Hits $96.50, Deeper Supply Deficits Ahead - Crux Investor",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa3JQM1l0ZjAtT2F4cl91RXcyXzRNWFZlVGZnX3NiWFpzVGNPMUZjVjJ5RnZWZXRZYWItbWFvdlFqMkxBbXQ1bU43UVB1bXduYU1ubm4wVFozUEVfRURVSzRSU1Z5X3J3QkVMWnVOUE5sYTY4Z3gyeHFHM09qbGZuU2M1bXBRMXVhb0dfdjVlRHBaby11Z3JCekZfTFlXUQ?oc=5",
       "date": "2026-09-10",
       "is_new": true
     },
     {
-      "scarcity": "copper",
-      "title": "Copper shortage or surplus? Banks split on 2027 outlook - Mining.com",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdjdVQkZBNzZCSl9oZ3VmLUd2cEtRdFNWR3JkYWhQVmNiOXJxSTZUMExwZGVJYkRULWhuRzFHZGpLTGpnMUVjOWRES0VTSnZHcm82MWxHcU5HRVExM2hKVkJhSHB3ams5YTNMRWdIbHVuSVZGOFBQVzNGbU53Q0sxdzFuZUY?oc=5",
-      "date": "2026-11-13",
-      "is_new": false
-    },
-    {
-      "scarcity": "copper",
-      "title": "The Copper Mining Market in 2026: Current and Future Trends - AZoMining",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VZlZPOC1JNTFwc045NDFobEtpcWdyNWRqd2t3b3hLeU1mTjBqcDNiUXVUaTczRTV0TW1LTno0Skt2NnhLVlQ4RldyNzNiYmtjYkVQOUQwbFhpU0NsZl9IUXJWaw?oc=5",
-      "date": "2026-06-08",
-      "is_new": true
-    },
-    {
-      "scarcity": "rare-earth-magnets",
-      "title": "China’s looming November export controls test rare earth refining, recycling ambitions - Fastmarkets",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcmlBemdxVEtRUUpUV3VmQmk5TkRLZEs1cmFOU2JrSmFoeWVsbmFWUWlPZmFLbHBMQ0RjUWc0SmM4YlJqdUpBcmF2NWxGUUNMYXNDSUNkQnlIakxYWVFjQVQxNWlqNUJBY05TZWJ4amdDSUZVaUdIQWpHVVAwMTUzSUQ2ckdxMjBsRS11ZDJjeXpJdTN5SDNHN1Q0d3RJVUFEQTZjZldOcXBTaGVvNi1EZDc0RHZjdk8xSkNVZWswbw?oc=5",
-      "date": "2026-09-10",
-      "is_new": true
-    },
-    {
-      "scarcity": "rare-earth-magnets",
-      "title": "Top 10 Countries by Rare Earth Metal Production - Investing News Network",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVkdoUU1YS1pFU2ZaRU0xRjE4empyMjQtaDdGa3QyYktMNGlxVC1EWUNESjRVX3NBVV9RZUlZaVo0VFBaRGJkTUNCd0FiRElLcFlGd3RNZWNEX2RBeHp5LV8zM3NhdjlESzhuS2RoZWhuNWZzeGNHcHRiZEU4bmVMUHlSamg4QS1SMnM5MmgzZjRxLVpfY21CZzRYNzM4eFZpR2gxcUdNLUNKNjRTck11Y3h4T2dSZ1dsajN0NzU3SUxVNWFa?oc=5",
-      "date": "2026-11-23",
+      "scarcity": "uranium",
+      "title": "Uranium's Newest Upswing About More Than Prices - Nuclear Fuel Market May Be Entering New Phase - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVXpyQmp3ODFkcW5HYkI2OUJ6NTRIOTd3UTFrMFNYQWp2MmNxdDk1VnEtVG1UNTFCNHZ2NzJEX2l1QnBxb1lUamZVZ3JadEtKVlNtaEVrdkdpVGNmTGQyN29FbVBBendhaXFrMWdtWlhqNURqemFRMW1EbGZvTXBWZnAteHVMNXZvS1g4OWJnY2NYNHMwdm9MNUVzRkwySzJQbkNzZEJkbURnN3FobGJRYUp0UUd5S1dkQ0xFQ1BmUlliSmRkMDg4Vlg4ZHJ2bDFOZTBQWXJsOHUyc0hLME1nSQ?oc=5",
+      "date": "2026-12-10",
       "is_new": false
     },
     {
@@ -2815,7 +2770,7 @@
       "title": "Xi Plays Long Game on US Chip Retaliation After Nvidia Saga - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRVl4NjNqN2gwZ0daMjNHNG1lRHU3bmVyQUszYk1BN0U1OXgyYkxJdjcwVjZZSHNQZUZ2VWZYM2g1UjRXTjBPSnpuUlZESWNuMkZHd0tpQnZuT2ZTVDNRR3RuYjlpbWsxWFYzQmxWa2ZMWnU5WUkyNnA4LWk0dHExVWdHRWhhd3J5MnIzNTJYT2pSZmZkaF9CVUVlQjd2OEhQeDZvX1VEb1Q2UzRhZ2I4?oc=5",
       "date": "2026-11-24",
-      "is_new": true
+      "is_new": false
     },
     {
       "scarcity": "graphite",
@@ -2826,32 +2781,74 @@
     },
     {
       "scarcity": "graphite",
-      "title": "Graphite Market Forecast: Top Trends for Graphite in 2027 - Investing News Network",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTE1qQmQzN0ZlSW15d09HcFFqZUR1ODYxTEZRWXgyZXgtLUVOMDFTRmFLVzdTYW4tVFF0ZEFTUTNhN0RIMXU4MnRzUEdWOUdXenJodTQyZ3h5VWs4Q0VPaF95OUdDUVNDWWgzNTM0a0FCWTdyYmpFMGg3UFZuSUZ6MHM1SUlvb0hWaUlsbjBTTXVrNnNhWTlZQkVkSlRrcVJscS1tal9JUkM2NmRJd2dOc2JGNA?oc=5",
-      "date": "2026-12-08",
+      "title": "Pushing Back on China, the Trump Administration Doubles Down on Silicon Anodes - The Information",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUTd1MF93TjcxcjliSTZZUkNZZ0dZUUxvdElISlJSQk4zZlRxWFNoMm11M3hBTUgtMTBGNUhIRF9TSVExTHJPNkhLVnV1NEZDekl6QmdGQkN4MllQbFlBei1sUnBvc3FmbHJtTXlnVDNmWG80dEVRZlA0WDBGcG1RVUpPVzZiWE1XSjFaZW55ZVVMZ2R0cUllOE1qYjNpdjRBMTU5RERNVWxSRkVtY0YtV3dHV0VOOU5ySEE?oc=5",
+      "date": "2026-08-26",
+      "is_new": true
+    },
+    {
+      "scarcity": "advanced-packaging",
+      "title": "Intel vs TSMC: How CoWoS Packaging Constraints Could Create an Opportunity for Intel Foundry - I/O Fund",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYjVOTG9McExHaDgyTFE2bTFkYThNS2poeHZkY3BoaXN2TU9uanotY291djF2UjNtd3ZJdUtyMzBLSkNGdFpfVWNEUzVKeFRqbG1UYkNGakpmNVdKYnotWG9hMGRjY1JweGtBVHhkRlNmNXUtT3g4SHM2YkFBRkpKVQ?oc=5",
+      "date": "2026-07-24",
+      "is_new": true
+    },
+    {
+      "scarcity": "advanced-packaging",
+      "title": "AI boom turns chip packaging into the next battleground for semiconductors - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVTRsRWo5SjhUM1lPV19Xc1ZKUjNWWEx1eTFkZEZLYmpjVG1FNFltZDRRdVBwZ3RBVnk0NlQtbDZmaWdmaFhSY0NFT3Rpa2YzZVRzNl8zSHNzcVdhR3RZdEpFeVNkMW93SDFrbTY5SE9NM3NneHpZOFYxN1FGOVU1ekxjSF9aZ2FyZnRXLU5aY2pFT0gtYTVwMEhfUmU2a2lOaURTeURqcDQ0M185ekd4ZWJwVHdiVWEwanduVElR?oc=5",
+      "date": "2026-11-05",
       "is_new": false
     },
     {
-      "scarcity": "hbm",
-      "title": "HBM Takes 23% of DRAM Wafers, Nears 30% by 2027 - shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNDJoa1haNmFBOVhWdWlSVFFHV0ZDNVNQaUhWMmZleF9qeTVGa0c0V0dySmVVVzk3RXhaTERiMThHS0hhbFZPMFZOcUhibTNrSWkzZ2lDOHU0QWNCYU96eGFIdk9EQnpVb05NaXIwQnZHTHZXYnJUNnc4TV9fQUxXSlJUeEdseTB1WHBKTlBlWnlQcVROR0dRb3VrV2pHdw?oc=5",
+      "scarcity": "semicap",
+      "title": "ASML Earnings Wednesday: EUV Bookings Will Show Whether the AI Chip Boom Is Sustainable - Tech Times",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSGN6WUVPVWNXcmtudEpHa0FOTkkxckhsSkptd2ZacU5seHl2YzFiOVliZGNSMTA4RUpoZ0Z1OG9HRlI0RlVZY3hISzF3ZHowZWE5TWQ0VVJTRm1vQzZ5WXBLRFpsYThCV1pWWDJNWWs0SXVibjVpR3VkMjl3Q2tmMzlsSUNfTEtKZXMyZDBGRmJNQ1pkVGR5a1hzUGFwMGNpZ3k3c0RfSmR2UENLR0g0OWM3UFJiUk5LYTBDR2ZPLVAzMGJCbVp2T2ZkOXNtdDQ?oc=5",
+      "date": "2026-07-10",
+      "is_new": true
+    },
+    {
+      "scarcity": "semicap",
+      "title": "Ahead of Earnings, Is ASML Stock Cheap, Expensive, or Fairly Valued? - Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR0lzYk4xQmg3NkJNdEJNenM0VENtQnNydkY1T3hVY1FmYk5yME5teFBuWHZXOXdUb1hTYUpOb3ZsY3hqUlprSWRlNU8xVF9mRTk4WXRrSngyUkEyT3IwbmhFX1Fjdm1QeXI1ckoyY1VUa2pwY092OEdIOWIxNENXNEdUVUN0WjNlakdzMXprbzk4Z1pibUw3UEtmanVCMFd4WlBfQWZjZlg?oc=5",
+      "date": "2026-10-12",
+      "is_new": true
+    },
+    {
+      "scarcity": "optical",
+      "title": "AI-Driven Optical Transceiver Investment Surges as Hyperscale Demand and Strategic M&A Reshape Global Connectivity Infrastructure - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRjVHS2lfdTQzbDlhMVY2UFVSaGFIaUFHSHVYaXo5RXlBSHhrYnhuR0p1TVN4dkQzYy0zVllRS1FLMXk2YW05UTNmQ19udlAwdjEtQXhoaGNod0l5eTl3Q25FcGc5Q3UwNnFCYVE5UHVIQUhJLWdwRXEzZXNUZW8tUnhlSG5adEstNUhxQjN6Z2dJbnBaYVFyZm95OGpLQzV2cXp0ZlZrZw?oc=5",
+      "date": "2026-08-31",
+      "is_new": true
+    },
+    {
+      "scarcity": "optical",
+      "title": "AAOI vs. Lumentum: Which Optical Networking Stock Has an Edge Now? - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOUxpTk1GNVpDcjlvTHRDcEM5b0R1TmFVOXpJU0IzOVphY0RTalN0TmtDcVNtSkhUY1JDSnVWTFp4MWs1V2tkOE5JNWNoOTJiMlUzVVI2d29MelVfamQ5eGE0c1JKc1p0dWNoWnhMRFFTdnJ0ZGVudHRpWXVBVzFwTnE0aTB6X3VpYzVPNTJKTXNPUUc2aFh6SlhscDBZX0FHN1hDZWctQ2M4VUJFWUtxVUJTaXBVMFgxd0Nr?oc=5",
       "date": "2026-11-24",
       "is_new": false
     },
     {
-      "scarcity": "hbm",
-      "title": "Micron: Irresistible 3x P/E After AI Panic (NASDAQ:MU) - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYkxQRUhGc0Zpampnb3ZSUFhBWFFzdTBOY2p3S3YwbGlCY25nY09JaHpSQ0FhVGJEQlkxX0k4bmlGVUNxbEtoTjJRWmI4NGdUdk53NWtqZ0tWRzNWX2l2SWxybUFqWURkSGtMUnA1Z3J3WFQ2eGdWNW1zNFFmdFFIR3ZmU3dpNkp6?oc=5",
-      "date": "2026-11-25",
-      "is_new": false
+      "scarcity": "specialty-materials",
+      "title": "Semiconductors in 2026: The AI‑Driven Upswing Meets Structural Bottlenecks - Medium",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZXBZMVZQVzRkanEwWlRkRXF2Z296RGhiN2c1TzlwUVZxY05Ba2xMZEJwSFN6SHdZSEFNNWxGaDIzN1h3UTR6WUNfQ2Z0N3NNX2Q0ajRSRmhCU3hJRnZyTDlvRml6dWI3MVlRWTl0ZnhqaHhfZGRrWlRyTkdyUW50LWkyRGY5Y1JDVmNSejFsNjROTnN1MXNRNVRhZmJiS3NMWjRaZXpodm1qZUNuUWxWZDFtbWlJel9Ednc?oc=5",
+      "date": "2026-01-28",
+      "is_new": true
+    },
+    {
+      "scarcity": "specialty-materials",
+      "title": "AI Expansion - Supply Chain Analysis For CoWoS And HBM - SemiAnalysis",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5WjZaU1NhQ0llRnFNODNxUmwzek5vaENEV3pqMEZpdVlfWlN3YWxfdHR5TFRxVlpEOTJXRWRHbEhxWUpINktlOGltd1JRZUIybl9WVjQzVk5rOWxfc3dSLXZZUWp0SmctOHM3ZTJ3NVVpVFlpblRCTnMzOUI?oc=5",
+      "date": "2023-07-26",
+      "is_new": true
     }
   ],
   "trigger_status": {
     "drawdown": {
       "met": false,
       "fired": false,
-      "value": -31.6,
-      "note": "avg -31.6% from 52w highs"
+      "value": -31.4,
+      "note": "avg -31.4% from 52w highs"
     },
     "sleeve_cap": {
       "met": false,
@@ -2871,7 +2868,9 @@
       "status": "monitoring",
       "confidence": 0,
       "met": false,
-      "citations": [],
+      "citations": [
+        "Data Center Contractor Defaults: Risk Transfer Strategies - For Construction Pros"
+      ],
       "evidence": {
         "headlines": [
           {
@@ -2882,7 +2881,7 @@
         "filings": []
       },
       "suggested_action": null,
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-16"
     },
     "mp_policy": {
       "status": "monitoring",
@@ -2894,10 +2893,6 @@
       "evidence": {
         "headlines": [
           {
-            "title": "Top 10 Countries by Rare Earth Metal Production - Investing News Network",
-            "date": "2026-11-23"
-          },
-          {
             "title": "China extends rare earth and battery export control pause to 2027 - Benchmark Source",
             "date": "2026-11-10"
           }
@@ -2905,7 +2900,7 @@
         "filings": []
       },
       "suggested_action": null,
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-16"
     },
     "leu_policy": {
       "status": "monitoring",
@@ -2917,7 +2912,7 @@
         "filings": []
       },
       "suggested_action": null,
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-16"
     },
     "turbine_rollover": {
       "status": "monitoring",
@@ -2936,7 +2931,7 @@
         "filings": []
       },
       "suggested_action": null,
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-16"
     },
     "memory_rollover": {
       "status": "monitoring",
@@ -2948,7 +2943,7 @@
         "filings": []
       },
       "suggested_action": null,
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-16"
     }
   },
   "alerts": {
@@ -3159,13 +3154,13 @@
     },
     "fc_thrust": {
       "trend": false,
-      "crash_off": false,
+      "crash_off": true,
       "thrust": false,
       "detail": {
-        "price": 176.50871088417804,
-        "sma200": 204.09,
-        "sma20": 179.43,
-        "ret252": 0.0088,
+        "price": 173.73977138010832,
+        "sma200": 203.94,
+        "sma20": 178.58,
+        "ret252": -0.007,
         "vol60": 0.362
       }
     },
@@ -3184,8 +3179,8 @@
       "missing": [],
       "term_inverted": false,
       "hy_stressed": false,
-      "vix_term": 0.96,
-      "vix": 23.25,
+      "vix_term": 0.982,
+      "vix": 24.61,
       "reasons": []
     },
     "options_suggestion": {
@@ -3198,12 +3193,12 @@
       "dte": "30-90d",
       "delta": "put ~0.20-0.35",
       "iv_band": "rich",
-      "vix": 23.3,
-      "iv_note": "IV is RICH (VIX 23.3) — premium is expensive: prefer DEBIT SPREADS (cap the long leg by selling a further strike) or buying shares over outright long calls/puts; if you sell premium, do it defined-risk."
+      "vix": 24.6,
+      "iv_note": "IV is RICH (VIX 24.6) — premium is expensive: prefer DEBIT SPREADS (cap the long leg by selling a further strike) or buying shares over outright long calls/puts; if you sell premium, do it defined-risk."
     },
-    "action": "Brakes on — favor cash / dry powder (below the 200-DMA with no thrust and no crash).",
+    "action": "Brakes on — raise cash, deploy only into the drawdown trigger (CRASH_OFF: trailing 252-day return negative AND 60-day vol > 25%).",
     "basis": "F+C Thrust ladder (Faber 200-DMA trend + Daniel-Moskowitz 252d-return/60d-vol crash + rising-20-DMA thrust re-entry) on the composite, + exit-only composite-stress overlay — see v23.mjs / FABER-CRASH-STRATEGY.md",
-    "note": "TREND ✗ · CRASH_OFF off · THRUST ✗ (composite -13% vs 200-DMA, 11% of names above their 200-DMA)"
+    "note": "TREND ✗ · CRASH_OFF ON · THRUST ✗ (composite -13% vs 200-DMA, 11% of names above their 200-DMA)"
   },
   "regime_instruments": {
     "QQQ": {
@@ -3319,14 +3314,14 @@
     }
   },
   "metrics": {
-    "cagr": 0.22,
+    "cagr": 0.213,
     "max_drawdown": 0.2751,
-    "calmar": 0.7998,
-    "sortino": 1.3346,
-    "sharpe": 0.9311,
+    "calmar": 0.7741,
+    "sortino": 1.2999,
+    "sharpe": 0.9074,
     "vol": 0.2462,
     "breaches_35": false,
-    "n": 721,
+    "n": 722,
     "basis": [
       "PAVE",
       "GRID",
@@ -3338,48 +3333,48 @@
       "ROBO",
       "UFO"
     ],
-    "window": "2024-01-24..2026-12-11",
+    "window": "2024-01-24..2026-12-14",
     "source": "accumulated DB (9/9 tickers)",
     "note": "trailing ~2.9y, target-weighted strategy basket (from accumulated history)",
     "fc_thrust_book": {
       "rule": "F+C Thrust (Faber + Crash + Thrust, canonical)",
-      "window": "2024-11-22..2026-12-11",
+      "window": "2024-11-22..2026-12-14",
       "years": 2.1,
       "switches": 9,
       "turnover_cost_bps": 90,
       "buyhold": {
-        "cagr": 0.1542,
+        "cagr": 0.1449,
         "max_drawdown": 0.2751,
-        "calmar": 0.5606,
-        "sortino": 0.9563,
-        "sharpe": 0.6707,
+        "calmar": 0.5268,
+        "sortino": 0.9123,
+        "sharpe": 0.6404,
         "vol": 0.2669,
         "breaches_35": false,
-        "n": 510
+        "n": 511
       },
       "fc_thrust": {
-        "cagr": 0.1783,
+        "cagr": 0.1779,
         "max_drawdown": 0.1458,
-        "calmar": 1.2229,
-        "sortino": 1.2667,
-        "sharpe": 0.89,
-        "vol": 0.2089,
+        "calmar": 1.2203,
+        "sortino": 1.2655,
+        "sharpe": 0.8891,
+        "vol": 0.2087,
         "breaches_35": false,
-        "n": 510
+        "n": 511
       },
       "realistic": {
-        "cagr": 0.1658,
+        "cagr": 0.1608,
         "max_drawdown": 0.2039,
-        "calmar": 0.8131,
-        "sortino": 1.1259,
-        "sharpe": 0.7926,
-        "vol": 0.2258,
+        "calmar": 0.7887,
+        "sortino": 1.0992,
+        "sharpe": 0.774,
+        "vol": 0.2256,
         "breaches_35": false,
-        "n": 510
+        "n": 511
       },
       "timeable_frac": 0.48,
       "max_dd_reduction": 0.1293,
-      "cagr_cost": -0.0241,
+      "cagr_cost": -0.033,
       "breach_35": {
         "buyhold": false,
         "fc_thrust": false,
@@ -3466,34 +3461,34 @@
         "proxy": "QQQ",
         "src": "db",
         "rule": "F+C Thrust (Faber + Crash + Thrust, canonical)",
-        "window": "2000-01-07..2026-12-11",
+        "window": "2000-01-07..2026-12-14",
         "years": 26.9,
         "switches": 167,
         "turnover_cost_bps": 1670,
         "buyhold": {
-          "cagr": 0.0826,
+          "cagr": 0.082,
           "max_drawdown": 0.8297,
-          "calmar": 0.0995,
-          "sortino": 0.615,
-          "sharpe": 0.4311,
+          "calmar": 0.0988,
+          "sortino": 0.6121,
+          "sharpe": 0.4291,
           "vol": 0.266,
           "breaches_35": true,
-          "n": 6772
+          "n": 6773
         },
         "fc_thrust": {
           "cagr": 0.093,
           "max_drawdown": 0.369,
           "calmar": 0.252,
-          "sortino": 0.864,
-          "sharpe": 0.6216,
+          "sortino": 0.8639,
+          "sharpe": 0.6215,
           "vol": 0.165,
           "breaches_35": true,
-          "n": 6772
+          "n": 6773
         },
         "realistic": null,
         "timeable_frac": null,
         "max_dd_reduction": 0.4607,
-        "cagr_cost": -0.0104,
+        "cagr_cost": -0.011,
         "breach_35": {
           "buyhold": true,
           "fc_thrust": true
@@ -3896,11 +3891,11 @@
     },
     "hvdc": {
       "flag": "none",
-      "rs": -0.0209,
-      "score": 81,
+      "rs": -0.0613,
+      "score": 80,
       "gate": 0.77,
       "static_gate": 0.66,
-      "live_gate": 0.94,
+      "live_gate": 0.93,
       "quality": 0.91,
       "contrarian": true,
       "components": {
@@ -3909,7 +3904,7 @@
         "defensibility": 1
       },
       "forced_flow": {
-        "dislocation": 0.849,
+        "dislocation": 0.869,
         "window": "selling",
         "intact": true,
         "flag": "accumulate",
@@ -3988,9 +3983,9 @@
     },
     "rare-earth-magnets": {
       "flag": "none",
-      "rs": 0.1473,
+      "rs": 0.1135,
       "score": 36,
-      "gate": 0.36,
+      "gate": 0.35,
       "static_gate": 0,
       "live_gate": 0.89,
       "quality": 0.88,
@@ -4001,7 +3996,7 @@
         "defensibility": 0.5
       },
       "forced_flow": {
-        "dislocation": 0.772,
+        "dislocation": 0.768,
         "window": "selling",
         "intact": false,
         "flag": "broken",
@@ -4033,9 +4028,8 @@
       }
     },
     "graphite": {
-      "flag": "inflecting",
-      "action": "accumulate",
-      "rs": 0.0498,
+      "flag": "none",
+      "rs": 0.0134,
       "score": 57,
       "gate": 0.68,
       "static_gate": 0.66,
@@ -4048,7 +4042,7 @@
         "defensibility": 0.5
       },
       "forced_flow": {
-        "dislocation": 0.72,
+        "dislocation": 0.756,
         "window": "selling",
         "intact": true,
         "flag": "accumulate",
@@ -4150,11 +4144,11 @@
     "specialty-materials": {
       "flag": "inflecting",
       "action": "accumulate",
-      "rs": 0.1264,
+      "rs": 0.1544,
       "score": 100,
       "gate": 0.9,
       "static_gate": 1,
-      "live_gate": 0.75,
+      "live_gate": 0.76,
       "quality": 1,
       "contrarian": true,
       "components": {
@@ -4163,7 +4157,7 @@
         "defensibility": 1
       },
       "forced_flow": {
-        "dislocation": 0.142,
+        "dislocation": 0.15,
         "window": "selling",
         "intact": true,
         "flag": "none",
@@ -4215,12 +4209,13 @@
       }
     },
     "reducers": {
-      "flag": "none",
-      "rs": -0.0725,
-      "score": 39,
-      "gate": 0.75,
+      "flag": "inflecting",
+      "action": "accumulate",
+      "rs": 0.0563,
+      "score": 36,
+      "gate": 0.71,
       "static_gate": 0.66,
-      "live_gate": 0.89,
+      "live_gate": 0.78,
       "quality": 0.52,
       "contrarian": false,
       "components": {
@@ -4229,7 +4224,7 @@
         "defensibility": 0
       },
       "forced_flow": {
-        "dislocation": 0.91,
+        "dislocation": 0.764,
         "window": "selling",
         "intact": false,
         "flag": "broken",
@@ -4283,11 +4278,11 @@
     "cryogenics": {
       "flag": "inflecting",
       "action": "accumulate",
-      "rs": 0.0982,
-      "score": 90,
-      "gate": 0.91,
+      "rs": 0.0423,
+      "score": 87,
+      "gate": 0.88,
       "static_gate": 1,
-      "live_gate": 0.77,
+      "live_gate": 0.7,
       "quality": 0.86,
       "contrarian": true,
       "components": {
@@ -4296,7 +4291,7 @@
         "defensibility": 1
       },
       "forced_flow": {
-        "dislocation": 0.563,
+        "dislocation": 0.56,
         "window": "selling",
         "intact": true,
         "flag": "none",
@@ -4357,7 +4352,7 @@
       "score": 100,
       "gate": 0.9,
       "static_gate": 1,
-      "live_gate": 0.75,
+      "live_gate": 0.76,
       "quality": 1,
       "contrarian": true,
       "components": {
@@ -4386,10 +4381,10 @@
       "id": "cryogenics",
       "scarcity": "He-3 + sub-Kelvin cryogenics",
       "sector": "Quantum",
-      "score": 90,
-      "gate": 0.91,
+      "score": 87,
+      "gate": 0.88,
       "static_gate": 1,
-      "live_gate": 0.77,
+      "live_gate": 0.7,
       "quality": 0.86,
       "contrarian": true,
       "components": {
@@ -4450,10 +4445,10 @@
       "id": "hvdc",
       "scarcity": "HVDC & HV cable",
       "sector": "Energy",
-      "score": 81,
+      "score": 80,
       "gate": 0.77,
       "static_gate": 0.66,
-      "live_gate": 0.94,
+      "live_gate": 0.93,
       "quality": 0.91,
       "contrarian": true,
       "components": {
@@ -4607,22 +4602,6 @@
       }
     },
     {
-      "id": "reducers",
-      "scarcity": "Precision reducers / roller screws",
-      "sector": "Robotics",
-      "score": 39,
-      "gate": 0.75,
-      "static_gate": 0.66,
-      "live_gate": 0.89,
-      "quality": 0.52,
-      "contrarian": false,
-      "components": {
-        "bind_proximity": 0.85,
-        "durability": 0.5,
-        "defensibility": 0
-      }
-    },
-    {
       "id": "advanced-packaging",
       "scarcity": "Advanced packaging (CoWoS / SoIC)",
       "sector": "Compute",
@@ -4643,7 +4622,7 @@
       "scarcity": "Heavy-RE (Dy/Tb) separation & NdFeB magnets",
       "sector": "Minerals",
       "score": 36,
-      "gate": 0.36,
+      "gate": 0.35,
       "static_gate": 0,
       "live_gate": 0.89,
       "quality": 0.88,
@@ -4652,6 +4631,22 @@
         "bind_proximity": 1,
         "durability": 1,
         "defensibility": 0.5
+      }
+    },
+    {
+      "id": "reducers",
+      "scarcity": "Precision reducers / roller screws",
+      "sector": "Robotics",
+      "score": 36,
+      "gate": 0.71,
+      "static_gate": 0.66,
+      "live_gate": 0.78,
+      "quality": 0.52,
+      "contrarian": false,
+      "components": {
+        "bind_proximity": 0.85,
+        "durability": 0.5,
+        "defensibility": 0
       }
     },
     {
@@ -5239,7 +5234,7 @@
       "thrust": false
     },
     "detail": {
-      "price": 631.7999877929688,
+      "price": 631.799987792969,
       "sma200": 685.88,
       "sma20": 649.52,
       "ret252": 0.0092,
@@ -5308,14 +5303,10 @@
           "generic": false
         }
       ],
-      "top_headline": {
-        "title": "Intel Starts Shipping High-NA EUV Silicon - More Than Moore",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBlY1lJNGE3ZjVDMDhYYlpNMnQyZTBIN3ZBWmJxYWN3MEZjZlo1b1c1NFpseGlFMDJOMEhkdHBKcGRPM3d5eFJEcEo2LW1TUWpJd3hVRUdhbGhJcVF3UzBoMzdpS3lyTGtWdHFSMTU2d2laRHkwaTBXQzRn?oc=5",
-        "date": "2026-07-16"
-      },
-      "heat": 50,
+      "top_headline": null,
+      "heat": 0,
       "rel": -0.0853,
-      "news_count": 5
+      "news_count": 0
     },
     {
       "id": "adv-packaging",
@@ -5371,9 +5362,9 @@
         }
       ],
       "top_headline": {
-        "title": "How Intel Is Challenging TSMC in AI Chip Packaging｜Industry｜2026-12-14｜web only - 天下雜誌",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZWjQ1OEl1akNxb3VtYUlFX2ZXOGVJVnhBNXlkZkRMQldxa183NW8wTTNNektsX2g0cU5Wb21aRExabXYtLTlobkk4eXA2aEw3LW92NzA2b2haNGpFM0VNNVBweFJTQ1E?oc=5",
-        "date": "2026-12-14"
+        "title": "[News] Intel Reportedly Taps Japan’s Toray for Custom Bonding Equipment to Scale EMIB Amid Substrate Bottlenecks - TrendForce",
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN0R0NlMxOXNMRTJ5N2lOTTE1S3hURDhlV3B3aHFVUWROMnhzVDB6V3pvblpXRmdXdkVZTXI5YUhBd1hBRl8yRFlMdXpKb3RSeWx4WjlzSGREZW9NSTBDazd1SGV0S1JuRHNZdENiZkZ1LW1VX1ZUSzlSWmc0U0djb0NEbnJ2eFEyYkJZT1QwVF9XMUdQcEx0UkdDR0Nqcl9JWXdvUnpQVG9udWxhUXNzRl82eHlEWHI2ck9CUzQtVEFROGVEcWY5aUprUFZSSm15Y3UxYjJLVmhDY05pZmxPcERBX0ktTHkx?oc=5",
+        "date": "2026-12-16"
       },
       "heat": 50,
       "rel": -0.113,
@@ -5434,12 +5425,12 @@
         }
       ],
       "top_headline": {
-        "title": "Will China's Heavy Rare Earth Monopoly Survive as Prices Soar? - IDTechEx",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeWxKVDBXdHdBZW1lVU00elJwdTlvaTdHZ0FnSnFuT1pVa2hORlF0aDFFVEpvNjFLZnd2X0RmQmdEWDhjV3hSWjlPVlltTVp0aWMwSlVzdENValhYU25xZ2xmSGxVSUJ3OGgzSFBGSVlOM3JoWjhBU3NGbkdVaTAzOTNJTktfQmtmRFAzTkQtbUR1TksxVUJqZ2hEOFpwTE9JRlhGbngtc3ZONjJfNzcxZQ?oc=5",
-        "date": "2026-12-09"
+        "title": "U.S. and Allies Team Up on Mining and Magnet Production, Accelerating Supply Chain Expansion to Challenge China’s Rare Earth Monopoly - economy.ac",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hbXhzRFB4ZEk2LTBrVndhWUYzT19jQkhXbTY1UF9sYlNDYUVtbW9KNDEyZk1aRXduZ3dXOW9JLThYd0EwRTNxS1dwZktfWVRPRXotTTJ2NFdLZw?oc=5",
+        "date": "2026-12-14"
       },
-      "heat": 94,
-      "rel": 0.1473,
+      "heat": 86,
+      "rel": 0.1135,
       "news_count": 5
     },
     {
@@ -5495,14 +5486,10 @@
           "generic": false
         }
       ],
-      "top_headline": {
-        "title": "AI accelerators, server CPUs drive ABF substrate shortage beyond 2029 - digitimes",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWVYtM1V1QXFsSEVabnliNGl2RV9RejlITnNmaF9FVFJpMm9XdmZJb3h4SUJBdTgyWGx0bS0tenhHUWppSlViaVlmYndsSHVvS3JGeGVtQktLZDM3OGpqOUVMZkR4YlZMVWlkMFFfVkJrU2pyRjRuMGFNY21NZG1PTWRtMDI0ZEdaOTdDOXhLd3F0ZDd2aHVPS3MtdUdCay1oTjBGaDRFQVJEVi1x?oc=5",
-        "date": "2026-12-13"
-      },
-      "heat": 100,
+      "top_headline": null,
+      "heat": 0,
       "rel": null,
-      "news_count": 5
+      "news_count": 0
     },
     {
       "id": "precision-reducers",
@@ -5519,8 +5506,8 @@
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBY2NneUZTeXRnSUphLUpyRTc3bHFMYUdrMzQ5THNtbTlhRWVxNjNNa2Zab0QyM3dvWV9zRUl5dmtYVEFoUWRaWVk1bXNaY1RPUmV0a2ktWTZ4QmJhT0dzTGt3?oc=5",
         "date": "2026-11-11"
       },
-      "heat": 50,
-      "rel": -0.0697,
+      "heat": 85,
+      "rel": 0.1104,
       "news_count": 5
     },
     {
@@ -5612,8 +5599,8 @@
         {
           "ticker": "IRDM",
           "company": "Iridium Communications Inc.",
-          "mentions": 16,
-          "score": 0.816,
+          "mentions": 15,
+          "score": 0.791,
           "generic": false
         },
         {
@@ -5638,14 +5625,10 @@
           "generic": false
         }
       ],
-      "top_headline": {
-        "title": "Double-catch drama: Why Starship's Flight 15 is so important to SpaceX - Space",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeUF0OVZiVkVsSWtMRzRWSDRmNkpwaFVGQkNYeFdvekE3WUFZN1FRWE51ZVFDZU5JTHNKWnZ3NGVQb3NUVGxpWWFqbXdDbWlHQW9xRzlVR0NYa0VXTk9OU1FqY1pFUlkzSFV0bWpMeXFKdWNQaG0wSkt1dWpOVUtVVlJjbV9hZEc3TVozSk9sVXZKLWcwcjh6amZKSURKU0VSc09HdS1wSFBacUdDUmwtQW5YSGFxcjRGMG81NFJ5T3NZcnpVSWlB?oc=5",
-        "date": "2026-11-13"
-      },
-      "heat": 60,
+      "top_headline": null,
+      "heat": 10,
       "rel": 0.0088,
-      "news_count": 5
+      "news_count": 0
     },
     {
       "id": "gallium-gan",
@@ -5784,10 +5767,14 @@
       ]
     }
   },
-  "digest": "_Analyst: groq:openai/gpt-oss-120b · Red-team: gemini:gemini-3.5-flash (cross-model adversarial review)_\n\n## Analyst\n- **LEU (Uranium enrichment) – Enrichment scarcity** – 8‑K (Reg FD) filed 12/07 disclosed a new DOE‑backed HALEU supply contract that adds ~15 kt‑SWU to the pipeline and pushes the plant’s commercial ramp to Q2 2028.  The backlog lift eases the “crowded” pricing outlook and makes a capacity‑driven upside trigger materially nearer.  \n\n- **CEG (Electrons / merchant power) – Electrons scarcity** – 8‑K/A (12/11) and 8‑K (12/09) only reported board changes; no new generation backlog or price guidance was given, so the scarcity exposure remains unchanged despite the “high‑priced” tag.  \n\n- **MU (HBM & TSV DRAM wafers) – HBM scarcity** – Market chatter (“Micron: Irresistible 3× P/E After AI Panic” 11/25) shows MU up >30 % YTD, yet the stock still trades at a forward‑PE well below peers (no fwd‑PE disclosed but implied ≈8× vs sector ~12‑15×).  The rally is price‑driven, not fundamentals‑driven, keeping the “buy‑the‑dip” case open.  \n\n- **GEV (Transformers & Gas‑turbine slots) – Transformers & Turbines scarcity** – Reuters (7/9) highlighted utilities scrambling for new transformers; GEV has not filed any 8‑K on capacity upgrades, so the “crowded” market remains a supply‑constrained risk with no immediate mitigation.  \n\n- **ETN (Large power transformers) – Transformers scarcity** – No filing in the window, but the Carnegie Endowment piece (12/8) flags a potential shortage through 2029.  Absence of guidance suggests pricing pressure could rise, keeping a “wait‑and‑see” stance for any deployment trigger.  \n\n- **VST (Electrons scarcity) – Electrons** – No recent SEC update; the scarcity map still shows “high‑priced” exposure.  With CEG’s board turnover and no capacity news, VST’s upside remains tied to a possible market‑wide power‑price rebound.  \n\n- **WMT (Consumer staples) – No direct scarcity link** – 10‑Q (11/30) showed modest top‑line growth and unchanged cap‑ex guidance; the filing does not affect any of the listed scarcity baskets, so it stays neutral for the structural‑tech‑scarcity thesis.  \n\n- **KO (Consumer staples) – No direct scarcity link** – 8‑K (12/14) announced an executive/board change; no operational or pricing guidance relevant to any scarcity, leaving its position unchanged.  \n\n*Takeaway:* The only SEC filing that materially shifts a scarcity exposure is LEU’s HALEU contract, pulling the enrichment‑scarcity trigger forward.  MU’s price surge, despite still cheap forward multiples, offers a potential entry point, while the rest of the scarcity‑linked names (GEV, ETN, VST) have no new capacity or backlog disclosures, keeping their “wait‑for‑pricing‑signal” stance.\n\n## Red-team\nHere is a red-team critique of the digest, flagging major contradictions, unsupported claims, and analytical bloat:\n\n*   **LEU’s catalyst is logically inverted:** Pushing a plant’s commercial ramp out to **Q2 2028** is a delay, not an upside trigger that is \"materially nearer.\" Framing a revenue milestone nearly 3.5 years away as an immediate catalyst ignores execution risk, capital expenditure drag, and net present value discounting. \n*   **MU claims rely on blog chatter, not hard data:** Guessing an \"implied ≈8x forward P/E\" while referencing an informal article headline claiming a \"3× P/E\" is completely unsupported. Furthermore, asserting that a >30% YTD rally during a generational HBM/AI hardware cycle is \"not fundamentals-driven\" without pulling a single 10-Q/10-K metric is baseless.\n*   **Illogical leap linking VST to CEG:** Tying VST’s revenue upside to routine board changes at CEG makes zero operational sense. Competitor board turnover has no transmission mechanism to regional merchant power pricing or grid demand.\n*   **GEV and ETN rely on stale news and non-financial sources:** Citing a months-old news report (July 9) for GEV and a think-tank commentary (Carnegie Endowment) for ETN is weak backing for a equity thesis. Worse, treating the *absence* of 8-Ks as confirmation of pricing power confuses a lack of corporate reporting with fundamental tightness.\n*   **WMT & KO are pure digest bloat:** Dedicating space to Consumer Staples names just to report that they announced routine board changes and have \"no scarcity link\" adds zero actionable insight and dilutes the focus of a tech-scarcity thesis.",
+  "digest": "_Analyst: groq:openai/gpt-oss-120b · Red-team: gemini:gemini-3.5-flash (cross-model adversarial review)_\n\n## Analyst\n- **CEG (“electrons” scarcity)** – 8‑K/A (12 Dec) disclosed an executive/board refresh. Management signaled a “review of merchant‑power asset pipeline,” hinting at a potential backlog lift. Stock is still near its 10‑yr low; forward‑PE not shown, keeping it cheap relative to peers.  \n\n- **LEU (enrichment – HALEU/SWU)** – 8‑K (7 Dec) Reg FD announced a DOE contract to fund a new HALEU production line slated for 2028‑29. Capacity expansion will tighten an already crowded market; the stock has risen ~15% YTD but forward multiples remain undefined → still a value‑oriented entry.  \n\n- **GEV (transformers & gas‑turbines scarcity)** – No filing, but recent headlines (Fortune 20 Nov on transformer shortage; Yahoo 22 Aug on turbine shortage) reinforce GEV’s exposure to two tight supply chains. The share is down ~4% YTD, off‑high –38%; a disclosed backlog or new order win would likely trigger a near‑term bounce.  \n\n- **MU (HBM / TSV scarcity)** – YTD +134% – the biggest mover in the list, yet forward‑PE is absent, implying the rally may still be under‑priced given the “high” scarcity rating. With EUV capacity constraints persisting, any guidance lift on HBM bookings would be a strong deploy signal.  \n\n- **NVX (battery‑grade graphite)** – YTD +95% after China’s export‑control extension (11 Nov). Despite a “medium” scarcity rating, the stock remains cheap on forward metrics; a supply‑tightening shock could accelerate upside.  \n\n- **ASML (semicap / advanced‑packaging scarcity)** – No SEC filing, but upcoming earnings (EU‑V bookings, 10 Jul) are a catalyst. Forward‑PE is modest; the stock trades at a “high” scarcity premium but still appears reasonably valued versus peers, making a post‑earnings entry attractive.  \n\n- **COHR (optical interconnect scarcity)** – YTD +29% while off‑high –41%. Recent optical‑transceiver demand surge (Yahoo 31 Aug) supports its upside. Forward multiples are not disclosed, keeping the stock relatively inexpensive for a “crowded” scarcity.  \n\n- **CCJ (uranium & enrichment scarcity)** – No filing, but uranium spot price hit $96.50 (10 Dec) and headlines flag a “crowded” market. CCJ is down ~35% YTD, off‑high –53%; forward‑PE is nil, suggesting a deep‑value entry if price momentum sustains.  \n\n## Red-team\nHere is the red-team critique of the digest, focusing on flawed logic, unpriced risks, and unsupported claims:\n\n*   **Logical Fallacy on Valuation (\"Missing Metrics = Cheap\"):** The digest repeatedly commits a fatal analytical error by claiming stocks are \"cheap,\" \"under-priced,\" or \"value-oriented\" *because* forward P/E multiples are missing, nil, or undefined (CEG, LEU, MU, COHR, CCJ). An absence of valuation metrics is a data gap, not evidence of a bargain. \n*   **Ignoring Massively Priced-In Rallies (MU, NVX):** Claiming Micron (+134% YTD) and Novonix (+95% YTD) remain \"under-priced\" ignores the reality that market participants have aggressively priced in HBM scarcity and China's graphite export controls. High YTD momentum makes these late-cycle momentum plays, not undiscovered value.\n*   **Economic Inversions & Speculative Leaps (LEU, CEG):** \n    *   *LEU:* Adding a new production line by 2028–29 increases supply, which *eases* market tightness—it does not \"tighten\" it. Furthermore, a catalyst 4–5 years away does not justify a near-term entry.\n    *   *CEG:* Equating a routine board refresh and pipeline \"review\" to an imminent backlog expansion is pure ungrounded speculation unsupported by the 8-K/A filing.\n*   **Misdiagnosing Red Flags as \"Deep Value\" (CCJ):** Cameco (CCJ) being down ~35% YTD while uranium spot prices sit near highs ($96.50) is a major warning sign. This divergence typically points to fixed-price contract caps, execution failure, or cost inflation—not an automatic \"deep-value entry.\" \n*   **Stale Data and Contradictory Narrative (GEV, ASML, COHR):** The digest relies on months-old headlines (August/November news for GEV and COHR) without filing verification, treating speculative order wins as guaranteed near-term catalysts. Additionally, describing ASML as trading at both a \"high scarcity premium\" and \"reasonably valued\" is a direct narrative contradiction lacking financial backing.",
   "errors": [
     "SMNEY: no quote from any source",
     "4185.T: no quote from any source",
-    "metrics: composite truncated to 721 bars (deepest member 2763) — shallow ticker NUKZ (724 bars) shrinks the date-intersection; metrics + regime composite run SHORT this scan"
+    "news hvdc: news 429",
+    "news copper: news 429",
+    "news rare-earth-magnets: news 429",
+    "news hbm: news 429",
+    "metrics: composite truncated to 722 bars (deepest member 2763) — shallow ticker NUKZ (725 bars) shrinks the date-intersection; metrics + regime composite run SHORT this scan"
   ]
 }

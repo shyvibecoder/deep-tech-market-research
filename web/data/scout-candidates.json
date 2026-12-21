@@ -1,65 +1,76 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-15",
+  "generated": "2026-12-21",
   "chair": "anthropic",
   "health": {
     "engines": [
       "constraint-shadow",
       "bom-ladder"
     ],
-    "leads": 13,
-    "suppressed": 4,
-    "candidates": 13,
+    "leads": 14,
+    "suppressed": 7,
+    "candidates": 14,
     "proposals": 0,
     "errors": 0
   },
   "candidates": [],
   "considered": [
     {
-      "id": "scout-high-voltage-generator-step-up-transformers",
-      "tickers": [],
-      "engine": "bom-ladder",
-      "reason": "below threshold after CRO (0.34)"
-    },
-    {
-      "id": "scout-grain-oriented-electrical-steel",
+      "id": "scout-here-are-2-3-upstream-structural-chokepoints-that-merchant-power-ipp-capacity-critically-depends-on",
       "tickers": [
-        "ATI",
-        "X"
+        "AVAV",
+        "DOV",
+        "BRKR"
       ],
       "engine": "bom-ladder",
-      "reason": "CRO veto: HALLUCINATION: Tickers ATI (Allegheny Technologies) and X (U.S. Steel) are not GOES producers. CLF/AK Steel is the U.S. GOES mill; NUE produces commodity steel, not GOES. Citing ATI/X as GOES proxies is a material misattribution — automatic veto per hallucination rule."
+      "reason": "low committee confidence (0.18)"
+    },
+    {
+      "id": "scout-large-power-transformers",
+      "tickers": [
+        "NMGX",
+        "SPXC",
+        "AMSC"
+      ],
+      "engine": "bom-ladder",
+      "reason": "low committee confidence (0.22)"
     },
     {
       "id": "scout-high-voltage-bushings",
       "tickers": [
-        "HIEEQ",
         "HUBB",
         "PPSI",
         "TXNM"
       ],
       "engine": "bom-ladder",
-      "reason": "low committee confidence (0.33)"
+      "reason": "CRO veto: HALLUCINATION: GE Vernova acquiring Trench for ~$9B (Oct 2026) is fabricated — no such deal exists in the training record. This invented anchor fact drives the entire 'already capitalized' argument. TXNM is a New Mexico utility, not a bushing manufacturer. Core thesis collapses on fabricated evidence."
     },
     {
-      "id": "scout-single-crystal-turbine-blades",
-      "tickers": [],
-      "engine": "bom-ladder",
-      "reason": "low committee confidence (0.18)"
-    },
-    {
-      "id": "scout-large-industrial-forgings",
-      "tickers": [],
-      "engine": "bom-ladder",
-      "reason": "low committee confidence (0.33)"
-    },
-    {
-      "id": "scout-utility-class-power-transformers",
+      "id": "scout-high-temperature-superalloy-forgings",
       "tickers": [
-        "AMSC"
+        "ATI",
+        "HWM"
       ],
       "engine": "bom-ladder",
-      "reason": "low committee confidence (0.28)"
+      "reason": "CRO veto: HALLUCINATION + OVER-REACH: 'Project Vulcan' as a named superalloy forging entrant and 'HAL/Safran LEAP forging pacts' are unverified — no public record confirms these as real capacity-add programs. Zero source excerpts support the H1 2027 qualification timeline claim. Invented specifics in a 0-excerpt proposal is automatic veto."
+    },
+    {
+      "id": "scout-medium-voltage-switchgear",
+      "tickers": [
+        "POWL",
+        "PPSI",
+        "SLNG"
+      ],
+      "engine": "bom-ladder",
+      "reason": "low committee confidence (0.19)"
+    },
+    {
+      "id": "scout-submarine-cable-armor-wire",
+      "tickers": [
+        "NONE"
+      ],
+      "engine": "bom-ladder",
+      "reason": "below threshold after CRO (0.36)"
     }
   ]
 }

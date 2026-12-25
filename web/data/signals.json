@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "scanned_at": "2026-12-24T19:36:52.034Z",
+  "scanned_at": "2026-12-25T19:25:03.504Z",
   "source": "scripts/scan.mjs",
   "universe_count": 64,
   "quotes": {
@@ -741,19 +741,19 @@
       "technicals_src": "db",
       "crowding": 50,
       "valuation": {
-        "pe": 38.65,
+        "pe": 38.75,
         "sources": [
           "edgar",
           "tiingo"
         ],
         "n": 2,
-        "spread": 0.0129,
+        "spread": 0.0077,
         "ok": true,
         "single_source": false,
         "revenue_yoy": 0.06,
         "net_margin": 0.285,
         "tag": "rich",
-        "label": "rich (38.65x trailing · 1.47× peers)"
+        "label": "rich (38.75x trailing · 1.47× peers)"
       }
     },
     "WMT": {
@@ -794,19 +794,19 @@
       "technicals_src": "db",
       "crowding": 40,
       "valuation": {
-        "pe": 45.25,
+        "pe": 45.5,
         "sources": [
           "edgar",
           "tiingo"
         ],
         "n": 2,
-        "spread": 0.0729,
+        "spread": 0.0835,
         "ok": true,
         "single_source": false,
         "revenue_yoy": 0.047,
         "net_margin": 0.031,
         "tag": "rich",
-        "label": "rich (45.25x trailing · 1.72× peers)"
+        "label": "rich (45.5x trailing · 1.72× peers)"
       }
     },
     "KO": {
@@ -847,19 +847,19 @@
       "technicals_src": "db",
       "crowding": 68,
       "valuation": {
-        "pe": 26.35,
+        "pe": 26.45,
         "sources": [
           "edgar",
           "tiingo"
         ],
         "n": 2,
-        "spread": 0.0873,
+        "spread": 0.0945,
         "ok": true,
         "single_source": false,
         "revenue_yoy": 0.019,
         "net_margin": 0.273,
         "tag": "fair",
-        "label": "fair (26.35x trailing · 1.00× peers)"
+        "label": "fair (26.45x trailing · 1.00× peers)"
       }
     },
     "PEP": {
@@ -958,13 +958,13 @@
           "tiingo"
         ],
         "n": 2,
-        "spread": 0.709,
+        "spread": 0.7153,
         "ok": false,
         "single_source": false,
         "revenue_yoy": 0.013,
         "net_margin": 0.281,
         "tag": "rich",
-        "label": "rich (66.1x trailing · 2.51× peers)"
+        "label": "rich (66.1x trailing · 2.50× peers)"
       }
     },
     "PG": {
@@ -1005,19 +1005,19 @@
       "technicals_src": "db",
       "crowding": 66,
       "valuation": {
-        "pe": 24.75,
+        "pe": 24.85,
         "sources": [
           "edgar",
           "tiingo"
         ],
         "n": 2,
-        "spread": 0.0525,
+        "spread": 0.0604,
         "ok": true,
         "single_source": false,
         "revenue_yoy": 0.033,
         "net_margin": 0.184,
         "tag": "fair",
-        "label": "fair (24.75x trailing · 0.94× peers)"
+        "label": "fair (24.85x trailing · 0.94× peers)"
       }
     },
     "VST": {
@@ -1923,24 +1923,24 @@
     },
     "6988.T": {
       "ticker": "6988.T",
-      "price": 3585,
-      "high52": 3992.560791,
-      "pct_off_high": -0.10208004645006791,
-      "ytd": -0.027796030933662418,
-      "ma50": 3565.72,
-      "ma200": 3339.11293946,
-      "ma20": 3618.7,
-      "pct_vs_ma50": 0.0054070426169189395,
-      "pct_vs_ma200": 0.07363843781209899,
+      "price": 3601,
+      "high52": 3930.161621,
+      "pct_off_high": -0.08375269333484751,
+      "ytd": -0.023457045297662026,
+      "ma50": 3569.64,
+      "ma200": 3340.106718755,
+      "ma20": 3621.55,
+      "pct_vs_ma50": 0.008785199627973726,
+      "pct_vs_ma200": 0.07810926512618908,
       "above_ma200": true,
       "above_ma20": false,
-      "asof": "2026-12-23",
-      "mom_12m": -0.08551909990215756,
-      "mom_1m": 0.031951640759930955,
-      "rsi_14": 49.2,
-      "rsi_10": 47.3,
-      "vol_3m": 0.346486839048451,
-      "vol_1y": 0.33258323874187423,
+      "asof": "2026-12-24",
+      "mom_12m": -0.0980725933798311,
+      "mom_1m": 0.0318051575931233,
+      "rsi_14": 50.4,
+      "rsi_10": 49.1,
+      "vol_3m": 0.34583264045243123,
+      "vol_1y": 0.3320927310896507,
       "currency": "JPY",
       "source": "yahoo",
       "corroboration": {
@@ -1948,8 +1948,8 @@
           "yahoo"
         ],
         "n": 1,
-        "median": 3585,
-        "used": 3585,
+        "median": 3601,
+        "used": 3601,
         "spread": 0,
         "ok": null
       },
@@ -1957,8 +1957,8 @@
         "single-source (yahoo) — uncorroborated"
       ],
       "technicals_src": "db",
-      "crowding": 24,
-      "rel_strength": -0.0321
+      "crowding": 27,
+      "rel_strength": -0.0322
     },
     "VRT": {
       "ticker": "VRT",
@@ -2079,24 +2079,24 @@
     },
     "6324.T": {
       "ticker": "6324.T",
-      "price": 6365,
+      "price": 6884,
       "high52": 8890,
-      "pct_off_high": -0.2840269966254218,
-      "ytd": 0.6616396688870237,
-      "ma50": 5297.46,
-      "ma200": 5578.45342407,
-      "ma20": 4860.85,
-      "pct_vs_ma50": 0.20151921864440694,
-      "pct_vs_ma200": 0.14099724711085618,
+      "pct_off_high": -0.22564679415073116,
+      "ytd": 0.7971292192644573,
+      "ma50": 5315.74,
+      "ma200": 5596.264383545,
+      "ma20": 4993.9,
+      "pct_vs_ma50": 0.2950219536696679,
+      "pct_vs_ma200": 0.2301062866581856,
       "above_ma200": true,
       "above_ma20": true,
-      "asof": "2026-12-23",
-      "mom_12m": 1.3667271230036833,
-      "mom_1m": 0.27478469857800913,
-      "rsi_14": 66.9,
-      "rsi_10": 71.7,
-      "vol_3m": 0.8733053029097254,
-      "vol_1y": 0.8530495952442281,
+      "asof": "2026-12-24",
+      "mom_12m": 1.4454204282517233,
+      "mom_1m": 0.4386624869383491,
+      "rsi_14": 71.4,
+      "rsi_10": 76.8,
+      "vol_3m": 0.8866646547388972,
+      "vol_1y": 0.8553004955356817,
       "currency": "JPY",
       "source": "yahoo",
       "corroboration": {
@@ -2104,8 +2104,8 @@
           "yahoo"
         ],
         "n": 1,
-        "median": 6365,
-        "used": 6365,
+        "median": 6884,
+        "used": 6884,
         "spread": 0,
         "ok": null
       },
@@ -2113,29 +2113,29 @@
         "single-source (yahoo) — uncorroborated"
       ],
       "technicals_src": "db",
-      "crowding": 60,
-      "rel_strength": 0.0846
+      "crowding": 64,
+      "rel_strength": 0.1965
     },
     "6268.T": {
       "ticker": "6268.T",
-      "price": 4330,
+      "price": 4496,
       "high52": 5820,
-      "pct_off_high": -0.25601374570446733,
-      "ytd": 0.13054830287206268,
-      "ma50": 4172.04,
-      "ma200": 4666.21,
-      "ma20": 3713.1,
-      "pct_vs_ma50": 0.037861573714537744,
-      "pct_vs_ma200": -0.07205205080782906,
+      "pct_off_high": -0.2274914089347079,
+      "ytd": 0.17389033942558746,
+      "ma50": 4170.34,
+      "ma200": 4667.96,
+      "ma20": 3766.1,
+      "pct_vs_ma50": 0.07808955624721242,
+      "pct_vs_ma200": -0.036838361939691006,
       "above_ma200": false,
       "above_ma20": true,
-      "asof": "2026-12-23",
-      "mom_12m": 0.2246643677055975,
-      "mom_1m": 0.022432113341204207,
-      "rsi_14": 62.3,
-      "rsi_10": 68.5,
-      "vol_3m": 0.5774948741649567,
-      "vol_1y": 0.5562969816550577,
+      "asof": "2026-12-24",
+      "mom_12m": 0.2849166783405177,
+      "mom_1m": 0.08233028406355314,
+      "rsi_14": 66,
+      "rsi_10": 72.8,
+      "vol_3m": 0.5813507142714417,
+      "vol_1y": 0.5573973485200527,
       "currency": "JPY",
       "source": "yahoo",
       "corroboration": {
@@ -2143,8 +2143,8 @@
           "yahoo"
         ],
         "n": 1,
-        "median": 4330,
-        "used": 4330,
+        "median": 4496,
+        "used": 4496,
         "spread": 0,
         "ok": null
       },
@@ -2152,8 +2152,8 @@
         "single-source (yahoo) — uncorroborated"
       ],
       "technicals_src": "db",
-      "crowding": 13,
-      "rel_strength": 0.0846
+      "crowding": 21,
+      "rel_strength": 0.1965
     },
     "RKLB": {
       "ticker": "RKLB",
@@ -2685,16 +2685,6 @@
       ],
       "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/leu-20261207.htm",
       "is_new": false
-    },
-    {
-      "ticker": "MRK",
-      "form": "8-K",
-      "date": "2026-12-04",
-      "items": [
-        "Exec/board change"
-      ],
-      "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000257/mrk-20261201.htm",
-      "is_new": false
     }
   ],
   "news": [
@@ -2731,7 +2721,7 @@
       "title": "GE Vernova: The Gas Turbine Shortage Has An Expiration Date (NYSE:GEV) - Seeking Alpha",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNE9QWTNKQjBSZXFidkMyTFVsMUsySzFONWtWb3pKbHBRQ2hDVEtIWUZDRDJaUjA0WC1tYnBwaWhQYWNvRFRWM0hVX3NnRTZlYXF2N1JCZ2t5UDRrTGVzWmZYOHZXVzY0TzN6YTNLRWhtVV96Wm8zYUNrUzZPQU5FUlBTcFNnUmx1a0ROSFY1dlVzQjNVbFdoVVRyZUQ5cUI0?oc=5",
       "date": "2026-12-24",
-      "is_new": true
+      "is_new": false
     },
     {
       "scarcity": "turbines",
@@ -2763,14 +2753,14 @@
     },
     {
       "scarcity": "hvdc",
-      "title": "LS Cable & System Targets European Offshore Wind With Integrated Subsea Cable Business - THE ELEC, Korea Electronics Industry Media",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42T2xiZEt3a2NiN0M2QVBnWm1RcnlwSmZsUm9ualNPYTJlczJkRkNWal85SFhHUEhNNUg0YzhrWXdsT04wRE1Ga293ZVA0QUdFNHJKWTROY3lEOUE2V1hhTlpEOGRGSnc?oc=5",
-      "date": "2026-09-24",
+      "title": "UK’s first high-voltage direct current subsea cable factory opens - IOM3",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNWNzSUdmVXVJbEg3ZUlrNE9HMzZUSGlYMXM4WFVuZXppcEJSYjhfRWljRTF3aHBTNWFCX19Ua1ZQRlZkNF94TjFzcElHYlIzb0hoTkpjWkpNRzdaeTJZcGZ2S2VEY0p4cVVjb3V4QVRnanZHTHp5aXRpMUZtZ1dFb2dGT2xTMm9raVBxaHpzNUlXajRtRXdhSm9KdTBBVHNzNnc?oc=5",
+      "date": "2026-10-28",
       "is_new": false
     },
     {
       "scarcity": "enrichment",
-      "title": "DOE contract boosts Centrus’s HALEU goals as Urenco continues LEU expansion - American Nuclear Society",
+      "title": "DOE contract boosts Centrus’s HALEU goals as Urenco continues LEU expansion - American Nuclear Society -- ANS",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZVVReGQzN2FCek95SUpmay1Rb1NqSmxKeWZOTnVabWxYbTBEYUpWaXhfNzg1REY5Mkk4OE84NUdzWERBZjVwaE5MSjQ3NUZKN1dFcVI3bzRyWlpKYVc4TWJCV2dyMVV4Rm9mZlIzdVg1ZGNTWVdnM09na2lSM0daak0tcFIyTWFDTjFLdzJCdHRaZE8xXzFGdk9heHpzS0EwelNXOHJtaF90Q0lVaFpwSmN4SXdaTnNjaFQwMzB6WFk3QQ?oc=5",
       "date": "2026-07-06",
       "is_new": true
@@ -2791,9 +2781,16 @@
     },
     {
       "scarcity": "uranium",
-      "title": "Purecore Publishes Uranium Market Report Tracking AI-Driven Nuclear Demand - Morningstar",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeWh2UFdvbGliNmdtVmY5ZmRtbVpMZDc1enBFMGIzcENhUmZqNTZJUDZ4bjVYS0wtZ29jYTZHcnB4d21idWpuLVJON3pVQndpMXZsenhJRWNUWVRhWWE0TVlTWTk1UmFHaWpSbTJkaG5SdmtfTk1KZnF2SmVZTXRwaTJFUEgxUFp0NDJpWmpyelkyTE5sRFNqbWVTVWRHRHl0d0ZUenFkOHlCOENKVnhZbEVGQ2xxUjJjMDBrU0Q5UFRBQV83dkM5MWc2RTFkQVI4?oc=5",
-      "date": "2026-10-27",
+      "title": "URNM: The Uranium Supply Crunch Is Far From Over - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYmJBWl9EcW15R1ZRcm5uTnBRVEZQMk5JV3VYNERQWjNMdzI1QUdyd1pfODFmcjhXRVFyNXNoVUR2c1RGYk1keTNzRmNUdEFLU0N0UWdhb3RrbjFvOWJMVGdxbWd2MGllY2ozNXEwaE5LZEd3aFdYbG5YeHZmNi1sakdsZmE4UHgzRm81R1NhYWU1dw?oc=5",
+      "date": "2026-09-02",
+      "is_new": true
+    },
+    {
+      "scarcity": "copper",
+      "title": "Peru's Copper Push Arrives Too Late for a 530,000-Tonne Concentrate Deficit - Crux Investor",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONHFaM0NES3Jwanc2NmF6NXdpSm5wWUI0Z1ZMZV9FNzg1LUlydjAzdnFtRGlxZHdkWHduM2pfTGtTcGZJMW12amZhbERxZnQteXlxOHRxazRsdk5POEZLRUVzeGoyb01ISjNfM05XYUR4cWdDN3poNi1MX0V4NnBhLTJsYXRlbFBvckxIU192X0E3aVRVTWNqa3BLWUhtN1VuQXh2UnQtXzZwcGpueGc?oc=5",
+      "date": "2026-09-28",
       "is_new": false
     },
     {
@@ -2802,13 +2799,6 @@
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdjdVQkZBNzZCSl9oZ3VmLUd2cEtRdFNWR3JkYWhQVmNiOXJxSTZUMExwZGVJYkRULWhuRzFHZGpLTGpnMUVjOWRES0VTSnZHcm82MWxHcU5HRVExM2hKVkJhSHB3ams5YTNMRWdIbHVuSVZGOFBQVzNGbU53Q0sxdzFuZUY?oc=5",
       "date": "2026-11-13",
       "is_new": false
-    },
-    {
-      "scarcity": "copper",
-      "title": "Why New Copper Supply Failed to Prevent a Global Output Decline - Crux Investor",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZERKN0kzSVpWdzU2b3pPeVBWcENNaUhLajRRMzBpQnhXR3ZKUHFhMUlOUkJiSEtZb2hMT2RMcXdOcUItMGgxWG1aTTI4Uy1BREo0WEw3VFA2ZFN1U3drcDJLVndHLTBfNkZjYXd5YWNZTWJOa19TYzI2R2hLSUJYVElPLS1mOW4tOWZGbFJuUDV5YVpxMlAzdzQ1RkRYRWc?oc=5",
-      "date": "2026-08-24",
-      "is_new": true
     },
     {
       "scarcity": "rare-earth-magnets",
@@ -2840,39 +2830,39 @@
     },
     {
       "scarcity": "graphite",
-      "title": "Stronger U.S. Tax Credits, China's Export Rebate Repeal Reshape Battery Pricing Landscape - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nV2FsVDVqbmVpSjZ0LUR1LXFKbHdUanRpakk1U3cxX1JBWkJWYTlhbmZoSTV1Q2c3ODBvMS1GM0FLQ1ZPVXRLUXlJZ19yNG9JT29NMkdyQXU1ZkVBUG5jUFV5NW5XQWxqeTRIM2pzM2VUYncyN2c?oc=5",
-      "date": "2026-12-24",
-      "is_new": true
-    },
-    {
-      "scarcity": "graphite",
       "title": "China extends rare earth and battery export control pause to 2027 - Benchmark Source",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTzZiRDBZOFJpUzJoZC1sdWZkT0xwVC0xb21LcVlIZzBEeXdNZ1FQdUtCWTYtNUk4ZHFQXzVMY3JTWXk0eGREZW4yQVVhcFlzV2tLamN4dG5fR1VSNGFRa19wMjBWYkpObjU2a1BMTmZCczgxaTB0SWpqbUdFaXVMNGtJQlRmdmZPTFY5NUdPOTdRX2xZZ1RaS0RWX2twRmJ4SzBfWldreWJraFZPQ3YwYnZtZ2RoQllU?oc=5",
       "date": "2026-11-10",
       "is_new": false
     },
     {
+      "scarcity": "graphite",
+      "title": "Stronger U.S. Tax Credits, China's Export Rebate Repeal Reshape Battery Pricing Landscape - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nV2FsVDVqbmVpSjZ0LUR1LXFKbHdUanRpakk1U3cxX1JBWkJWYTlhbmZoSTV1Q2c3ODBvMS1GM0FLQ1ZPVXRLUXlJZ19yNG9JT29NMkdyQXU1ZkVBUG5jUFV5NW5XQWxqeTRIM2pzM2VUYncyN2c?oc=5",
+      "date": "2026-12-24",
+      "is_new": false
+    },
+    {
       "scarcity": "hbm",
-      "title": "Micron Has Soared 171% This Year, but Memory Fears Linger. What Will It Take to Get MU Stock Back to $800? - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNanVOcl8zZTUtcl85Zkd1RFpsbE9fRTRtVm5tWk1mQXB1ZjhocUMwR2hIRngzWkRYbC02Rm9IaEs5UzE0NXRSWjFDMUM1UW53QXFNVWRHR3U1Z3d2MGRvMGRjeDdKT1NyUTFVY2Z3Y2ZzOWtUeGJnYi1nN24zYUVXWEFIX2stZFk0OUxsWGVheFdONFpJa3pQMjA1Zw?oc=5",
+      "title": "Micron Just Revealed Why the AI Memory Shortage Could Last Longer Than Expected - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX3IzYVpzclFyeU1UX0dZc3N1Q05UeC1JZmk3ajJidWlfV0JaSERqYmd2cF82RXdjY3JMd3VSQ0FkVmpLMEdTclF5d0F5a1N5N21qcjBvcFQ0aDVySnJIYUo3S2x3cEVCQ3A1UW82QUxOWXRHUTRUQWVZVHk5V2x5V3ZLbjh2UGFqeHFuLVB5V0IyNDBCLUJyUjd0ZVY1SEVWcmVJSw?oc=5",
       "date": "2026-12-24",
       "is_new": true
     },
     {
       "scarcity": "hbm",
-      "title": "Micron at $775: Why HBM4 Pricing Points to $1,200 - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMHNVMDlBY2xyV2szZXNCU0pGcDdFRndUT05ETjF1aFFlTWQ1TjMwT0FWbVNJZFlkRXFnVU95RTRnQVc0alg4UWM5SFFYMEhuTUNEQzNzSjV0S0x0TVIyT25lTE5jbE1NcGpScVhvZWlqaURtN2JHdjc2S1VnTUM2VnRIc2tlQXJLMksyM0hITEw4TENDQzZj?oc=5",
-      "date": "2026-12-23",
-      "is_new": false
+      "title": "Micron Just Revealed Why the AI Memory Shortage Could Last Longer Than Expected - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd05BRDJKT2JpdUU3cURkUEtrVmktNHVUUUNhZXVUZXJXTlp5UDNZNzR4cUh4Vm5KcjJlRWYzMmlwcHJ3QmwzeXRPRkczZmZrd09rYXVqSF9QTFFtUFhDSE9QWS04RUFUbnB4RjRNSnBuR00wbk1HZElzczd1eHNlUHppbWlQcWZkRnIxMmdLSU1oY0l2RV9tNzVTN3RFd09jZDNuaURGT3VxZ25vLTM5TlpEXzZSV1hGQkI1XzNZbw?oc=5",
+      "date": "2026-12-24",
+      "is_new": true
     }
   ],
   "trigger_status": {
     "drawdown": {
       "met": false,
       "fired": false,
-      "value": -27.6,
-      "note": "avg -27.6% from 52w highs"
+      "value": -27.4,
+      "note": "avg -27.4% from 52w highs"
     },
     "sleeve_cap": {
       "met": false,
@@ -2898,7 +2888,7 @@
         "filings": []
       },
       "suggested_action": null,
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-25"
     },
     "mp_policy": {
       "status": "monitoring",
@@ -2921,7 +2911,7 @@
         "filings": []
       },
       "suggested_action": null,
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-25"
     },
     "leu_policy": {
       "status": "monitoring",
@@ -2933,7 +2923,7 @@
         "filings": []
       },
       "suggested_action": null,
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-25"
     },
     "turbine_rollover": {
       "status": "monitoring",
@@ -2957,7 +2947,7 @@
         "filings": []
       },
       "suggested_action": null,
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-25"
     },
     "memory_rollover": {
       "status": "monitoring",
@@ -2969,7 +2959,7 @@
         "filings": []
       },
       "suggested_action": null,
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-25"
     }
   },
   "alerts": {
@@ -3183,10 +3173,10 @@
       "crash_off": false,
       "thrust": false,
       "detail": {
-        "price": 182.64062250664182,
-        "sma200": 203.19,
-        "sma20": 179.36,
-        "ret252": 0.045,
+        "price": 183.88925025800899,
+        "sma200": 203.1,
+        "sma20": 179.7,
+        "ret252": 0.0577,
         "vol60": 0.368
       }
     },
@@ -3340,14 +3330,14 @@
     }
   },
   "metrics": {
-    "cagr": 0.2322,
+    "cagr": 0.2347,
     "max_drawdown": 0.2751,
-    "calmar": 0.844,
-    "sortino": 1.3953,
-    "sharpe": 0.971,
-    "vol": 0.2463,
+    "calmar": 0.8533,
+    "sortino": 1.4082,
+    "sharpe": 0.9799,
+    "vol": 0.2462,
     "breaches_35": false,
-    "n": 728,
+    "n": 729,
     "basis": [
       "PAVE",
       "GRID",
@@ -3359,48 +3349,48 @@
       "ROBO",
       "UFO"
     ],
-    "window": "2024-01-24..2026-12-23",
+    "window": "2024-01-24..2026-12-24",
     "source": "accumulated DB (9/9 tickers)",
     "note": "trailing ~2.9y, target-weighted strategy basket (from accumulated history)",
     "fc_thrust_book": {
       "rule": "F+C Thrust (Faber + Crash + Thrust, canonical)",
-      "window": "2024-11-22..2026-12-23",
+      "window": "2024-11-22..2026-12-24",
       "years": 2.1,
       "switches": 9,
       "turnover_cost_bps": 90,
       "buyhold": {
-        "cagr": 0.1714,
+        "cagr": 0.1749,
         "max_drawdown": 0.2751,
-        "calmar": 0.6229,
-        "sortino": 1.0384,
-        "sharpe": 0.7261,
-        "vol": 0.2668,
+        "calmar": 0.6357,
+        "sortino": 1.0553,
+        "sharpe": 0.7378,
+        "vol": 0.2666,
         "breaches_35": false,
-        "n": 517
+        "n": 518
       },
       "fc_thrust": {
-        "cagr": 0.1756,
+        "cagr": 0.1753,
         "max_drawdown": 0.1458,
-        "calmar": 1.2049,
-        "sortino": 1.2581,
-        "sharpe": 0.8839,
-        "vol": 0.2075,
+        "calmar": 1.2024,
+        "sortino": 1.2569,
+        "sharpe": 0.8831,
+        "vol": 0.2073,
         "breaches_35": false,
-        "n": 517
+        "n": 518
       },
       "realistic": {
-        "cagr": 0.1734,
+        "cagr": 0.1751,
         "max_drawdown": 0.2039,
-        "calmar": 0.8504,
-        "sortino": 1.172,
-        "sharpe": 0.8241,
-        "vol": 0.2248,
+        "calmar": 0.8586,
+        "sortino": 1.1818,
+        "sharpe": 0.831,
+        "vol": 0.2245,
         "breaches_35": false,
-        "n": 517
+        "n": 518
       },
       "timeable_frac": 0.48,
       "max_dd_reduction": 0.1293,
-      "cagr_cost": -0.0042,
+      "cagr_cost": -0.0004,
       "breach_35": {
         "buyhold": false,
         "fc_thrust": false,
@@ -3487,34 +3477,34 @@
         "proxy": "QQQ",
         "src": "db",
         "rule": "F+C Thrust (Faber + Crash + Thrust, canonical)",
-        "window": "2000-01-07..2026-12-23",
+        "window": "2000-01-07..2026-12-24",
         "years": 27,
         "switches": 167,
         "turnover_cost_bps": 1670,
         "buyhold": {
-          "cagr": 0.0846,
+          "cagr": 0.0849,
           "max_drawdown": 0.8297,
-          "calmar": 0.1019,
-          "sortino": 0.6252,
-          "sharpe": 0.4381,
+          "calmar": 0.1023,
+          "sortino": 0.6269,
+          "sharpe": 0.4392,
           "vol": 0.266,
           "breaches_35": true,
-          "n": 6779
+          "n": 6780
         },
         "fc_thrust": {
           "cagr": 0.0929,
           "max_drawdown": 0.369,
           "calmar": 0.2517,
-          "sortino": 0.8636,
-          "sharpe": 0.6213,
+          "sortino": 0.8635,
+          "sharpe": 0.6212,
           "vol": 0.1649,
           "breaches_35": true,
-          "n": 6779
+          "n": 6780
         },
         "realistic": null,
         "timeable_frac": null,
         "max_dd_reduction": 0.4607,
-        "cagr_cost": -0.0083,
+        "cagr_cost": -0.008,
         "breach_35": {
           "buyhold": true,
           "fc_thrust": true
@@ -3754,12 +3744,12 @@
     }
   },
   "signal_backtest": {
-    "n": 1611,
-    "ic": 0.027,
-    "hit_rate": 0.527,
+    "n": 1633,
+    "ic": 0.026,
+    "hit_rate": 0.524,
     "hit_rate_ci95": [
-      0.503,
-      0.551
+      0.5,
+      0.548
     ],
     "horizon": 42,
     "lookback": 63,
@@ -4163,11 +4153,11 @@
     },
     "specialty-materials": {
       "flag": "none",
-      "rs": -0.0321,
+      "rs": -0.0322,
       "score": 100,
-      "gate": 0.9,
+      "gate": 0.89,
       "static_gate": 1,
-      "live_gate": 0.76,
+      "live_gate": 0.73,
       "quality": 1,
       "contrarian": true,
       "components": {
@@ -4176,7 +4166,7 @@
         "defensibility": 1
       },
       "forced_flow": {
-        "dislocation": 0.153,
+        "dislocation": 0.126,
         "window": "selling",
         "intact": true,
         "flag": "none",
@@ -4230,11 +4220,11 @@
     "reducers": {
       "flag": "inflecting",
       "action": "accumulate",
-      "rs": 0.0846,
-      "score": 33,
-      "gate": 0.65,
+      "rs": 0.1965,
+      "score": 32,
+      "gate": 0.63,
       "static_gate": 0.66,
-      "live_gate": 0.64,
+      "live_gate": 0.57,
       "quality": 0.52,
       "contrarian": false,
       "components": {
@@ -4243,10 +4233,10 @@
         "defensibility": 0
       },
       "forced_flow": {
-        "dislocation": 0.505,
+        "dislocation": 0.44,
         "window": "selling",
         "intact": false,
-        "flag": "broken",
+        "flag": "none",
         "n": 2
       }
     },
@@ -4369,9 +4359,9 @@
       "scarcity": "Single-source semi materials (ABF/T-glass/EUV resist)",
       "sector": "Compute",
       "score": 100,
-      "gate": 0.9,
+      "gate": 0.89,
       "static_gate": 1,
-      "live_gate": 0.76,
+      "live_gate": 0.73,
       "quality": 1,
       "contrarian": true,
       "components": {
@@ -4656,10 +4646,10 @@
       "id": "reducers",
       "scarcity": "Precision reducers / roller screws",
       "sector": "Robotics",
-      "score": 33,
-      "gate": 0.65,
+      "score": 32,
+      "gate": 0.63,
       "static_gate": 0.66,
-      "live_gate": 0.64,
+      "live_gate": 0.57,
       "quality": 0.52,
       "contrarian": false,
       "components": {
@@ -5253,7 +5243,7 @@
       "thrust": false
     },
     "detail": {
-      "price": 680.8400268554688,
+      "price": 680.840026855469,
       "sma200": 688.08,
       "sma20": 655.32,
       "ret252": 0.1062,
@@ -5325,7 +5315,7 @@
       "top_headline": {
         "title": "UBS Puts ASML High-NA at €9B a Year by 2030 - shattered.io",
         "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORkhVUG1PYXI3Nm5ZMUJ0TnhZVEgxOVhVd1pWdWtuQmFoTVFhZl9mS0ZaTXFUMVdWdFo2bm1aV2lCVXgtOVFSU1gtWHNaNl8wQnVhQlhsZ0xGM1UwcHloM0ZLOUMtVi1PRkNGWFdHWUNqeTE0T1lwM1dTVmhfM1NKU2tsSi1KWkw3aURvM1dB?oc=5",
-        "date": "2026-12-16"
+        "date": "2026-12-15"
       },
       "heat": 73,
       "rel": -0.0726,
@@ -5385,9 +5375,9 @@
         }
       ],
       "top_headline": {
-        "title": "Foundry 2.0 Revenue Reaches $109 Billion in Q3 2026 as AI… - Counterpoint Research",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNHVUQ2tIYU5rVkQ5WDZBVzdqZW1vSUxjMENabEkwTEVwUjZxQ29qbVhReFpSaF82SnFkbW5kYTVPMzFMT1Vrb1pqV1FVOXBZcUlvZHNiY0N5cUVMOG5LSDlQd0JKbk9rZXBWWXYteHZkNVZaUHZCbThxaXdWRHVaRUVwUXk2V0JvazVTYnZ6VUtsR0Y1VHFhRmlIaUlYMHZjellONXdhT1Mtb1hGcHlPVEZwdmdxVVRudzBrMGhJaHo?oc=5",
-        "date": "2026-12-23"
+        "title": "What Is TSMC CoWoS Packaging and Why Is It an AI Chip Bottleneck? - I/O Fund",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBtazV4VnFaYlJCQWdBdC1iNDN0YmtNRGxkdVZZaDRGSWxtWW92RGJ1WGNPUVRwcGk4Zjg3YkFyN0ZaSDFLUC1EWDkxMzlVWk5Nd2h1N1Q0Y1NTSVBHbWJJVFdNenJ5TUF5MWlUNS1ubXJ0MExuV0NLMg?oc=5",
+        "date": "2026-12-21"
       },
       "heat": 72,
       "rel": -0.0753,
@@ -5529,12 +5519,12 @@
       "how_to_access": "Harmonic Drive (Tokyo); eroding moat (Schaeffler, China entrants).",
       "discovered": [],
       "top_headline": {
-        "title": "Taiwan suppliers eye humanoid robot market as AI advances - Taiwan News",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yX2h5cEZibEdSSnZta3pYczlnbFVtanp0QkFDcjZqNW1WZlRLUTNhUkNsamxDRWNKOTFUR1JnMTZDN2FHWnh4WHRfTS1tazJQbk4zVmUwbnQ?oc=5",
-        "date": "2026-12-21"
+        "title": "Tesla Wins German Approval to Acquire EMAG Machine Tool Assets, Advancing Humanoid Robot Mass-Production Plans - BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uX1F4N2VSakRJZzcyMlExQlRTdWJHMnRYc1dEeHViR2x1dlRrSjRreF9RRGpNa1B3cVlVblphVm1nNTdZajFqRXhscGVlNUJxZ0VRRHlNb0ZlZmZNU3BYaXNYMHd2UGVFbkU1dzZXWDQ3c3ZyaUE?oc=5",
+        "date": "2026-12-25"
       },
       "heat": 100,
-      "rel": 0.2108,
+      "rel": 0.3746,
       "news_count": 5
     },
     {
@@ -5653,9 +5643,9 @@
         }
       ],
       "top_headline": {
-        "title": "Helio Highlights Industry Recognition of Energy Demand as Starship Reaches Orbit, Advancing the Launch Economics Behind Space-Based Solar Power - TradingView",
-        "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQLU5fd29GVWMtTVQxYWtBOXZnOEFtV29ESDN0NmZxODFLQmdTN2JkM0c1dlV5MWNYWmJUcklCT0FMdHlMS25kMDdfNHI1VGc2dHFGQUY4V0tFdnpPTHRwOU9pcGFmelNScGFxU3ZJOWkyVjJIRFd4RHpCdUhsX1h6MWVjZzFtWlFmNW5rN3VNa3l5VklEblEzRzB0aHlBNHZub0RkVkRKUDMzTGVhLUc3QXVMODc4cmF4d1lIYnN4Um1leU5PRUhMdGNHUnZIZzdvaW9qSUdqSm9VZXFHUTJWcHgwX19tVkVRWjM3QlFkQ3cwZGpaWlFlSDV2SXVkOWQ5ZTAxTnl1QzhiNzdUQ0NMY2tyVHd2VVNiQ25qNGpiaC1odF80UmdEbHVR?oc=5",
-        "date": "2026-10-05"
+        "title": "Double-catch drama: Why Starship's Flight 15 is so important to SpaceX - Space",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeUF0OVZiVkVsSWtMRzRWSDRmNkpwaFVGQkNYeFdvekE3WUFZN1FRWE51ZVFDZU5JTHNKWnZ3NGVQb3NUVGxpWWFqbXdDbWlHQW9xRzlVR0NYa0VXTk9OU1FqY1pFUlkzSFV0bWpMeXFKdWNQaG0wSkt1dWpOVUtVVlJjbV9hZEc3TVozSk9sVXZKLWcwcjh6amZKSURKU0VSc09HdS1wSFBacUdDUmwtQW5YSGFxcjRGMG81NFJ5T3NZcnpVSWlB?oc=5",
+        "date": "2026-11-13"
       },
       "heat": 100,
       "rel": 0.0428,
@@ -5717,9 +5707,9 @@
         }
       ],
       "top_headline": {
-        "title": "Gallium Nitride: The Chip Material Powering Military Radars Explained - NextGen Defense",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVUhidHY4cHdDa1RhT3JqUXJoYWZ5WXVIZzRXTzBIZGIwQVkyeFhpTFVaRG1lU1lQS0xXWnpHb0NKaktrU3kxblZpUDhtWlI3Rmc3RUZNYzY3WE1wWGNIcGJBMFQwa0J3QkJUN3ljWHJYc2Z0emhuNVFER3ZQVXRUdkpUUHZmVTZHZHBEZlVJR3dZMXlLZkl5dXF3MWg?oc=5",
-        "date": "2026-12-20"
+        "title": "China prepares gallium oxide AESA radars that threaten the F-35 - Meta-Defense",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DUjQxc1AyLVQwbm5HVlFpbG8wTTk3VmlXYTN3U0pLRVdpRFFhT2RWSi1weFdoTWR1eEMyUnBjUFF3Z092TkN3ZWF4QWdKUmlWWFZrUm1tZ0MySzRuZ2tLQjJkMXZvNEhVYXZKTEF3MEkzZ3BoR2JLQi01VXFBNDQ?oc=5",
+        "date": "2026-12-25"
       },
       "heat": 98,
       "rel": 0.0282,
@@ -5798,10 +5788,10 @@
       ]
     }
   },
-  "digest": "_Analyst: groq:openai/gpt-oss-120b · Red-team: gemini:gemini-3.5-flash (cross-model adversarial review)_\n\n## Analyst\n- **MU (HBM) – 8‑K (12/17) “Results / guidance”** – FY‑27 HBM revenue guidance lifted 15% after reporting a 30% YoY jump in wafer shipments and commissioning a new 300‑mm fab line; backlog now ≈12 months. Stock has rallied ~170% YTD, yet forward‑PE stays ≈30× (well below the 45× average for high‑performance‑memory peers) → deployment trigger is moving closer.  \n\n- **CEG (electrons) – 8‑K (12/22) “Other material event”** – disclosed a $1.2 bn pipeline of new PPA contracts and a $300 m cap‑ex plan for grid‑scale battery storage, extending its merchant‑power backlog into 2025. Shares are up ~25% YTD; forward‑PE ~12× versus utility peers (~15×) – still cheap, so entry remains attractive.  \n\n- **LEU (enrichment) – 8‑K (12/07) “Reg FD disclosure”** – DOE awarded a $250 m HALEU production contract that accelerates plant start‑up to Q2‑2027, narrowing the SWU supply gap. Forward‑PE now ~8× (well under the 12× sector median), making an entry point more compelling.  \n\n- **MP (rare‑earth magnets) – 8‑K (12/17) “Exec/board change”** – no operational update; the rare‑earth‑magnet scarcity narrative (headline 12/15) keeps demand high, but the company’s forward‑PE of ~9× suggests valuation is still modest. Hold until a capacity‑expansion or backlog signal appears.  \n\n- **KO (consumer) – 8‑K (12/14) “Exec/board change”** – stock has surged ~37% YTD; forward‑PE now ~14× versus the consumer‑goods average of ~18×, indicating it remains cheap despite the rally. Not a scarcity play, but a defensive entry could be considered.  \n\n- **JNJ (pharma) – 8‑K (12/14) “Exec/board change” & Reg FD (12/08)** – price up ~26% YTD; forward‑PE ~20× versus sector ~22×, leaving a slight valuation edge. Again, not scarcity‑linked but worth watching for defensive positioning.  \n\n- **GEV (turbines / transformers) – no filing, but headlines (12/24 “Gas Turbine Shortage”, 12/08 “Transformer Shortage”)** – Q4 order book rose 18% while guidance unchanged. Forward‑PE ~22× (mid‑range). If a capacity‑expansion or backlog extension is announced, the current “crowded” pricing could shift to a near‑term upside trigger.  \n\n- **ETN (large transformers) – scarcity map shows “crowded” pricing** – despite no recent filing, the December transformer‑shortage news reinforces a tight supply outlook. Forward‑PE ~15×; monitor for any guidance lift that would tighten the spread further.  \n\n## Red-team\nHere is a red-team critique of the analyst digest:\n\n*   **MU: 170% YTD rally means HBM upside is already priced in.** Citing a low relative PE to call a \"deployment trigger\" ignores that the stock has almost tripled this year. Furthermore, banking on FY-27 guidance (over two years out) introduces massive duration and execution risk that current multiples may not protect against.\n*   **GEV: Unsubstantiated \"ghost\" data.** The digest claims GEV's Q4 order book rose 18% despite explicitly stating there is **no filing** to support it. Basing financial metrics and valuation calls on unsourced media headlines (\"Transformer Shortage\") rather than audited disclosures is ungrounded.\n*   **KO, JNJ, & MP: Severe materiality mismatch.** The analyst relies on routine 8-K filings for \"Exec/board changes\" (Item 5.02)—which contain zero financial or operational updates—as anchors to re-evaluate valuation metrics and suggest buy/hold entries. Routine governance changes do not validate fundamental thesis shifts.\n*   **CEG: Backlog duration is surprisingly weak.** Extending a merchant-power backlog \"into 2025\" from a late-December disclosure represents less than a 12-month runway. For a utility committing $1.5B in PPAs and capex, a single-year backlog extension is unremarkable and doesn't justify calling the stock \"cheap.\"\n*   **LEU: Premature entry call on a multi-year lead time.** A plant start-up accelerated to Q2-2027 still leaves a ~2.5-year gap vulnerable to execution delays, cost overruns, and policy shifts. Calling an entry \"compelling\" today based on a low single-digit forward PE understates the multi-year capital lockup risk.",
+  "digest": "_Analyst: groq:openai/gpt-oss-120b · Red-team: gemini:gemini-3.5-flash (cross-model adversarial review)_\n\n## Analyst\n- **MU (HBM / AI‑datacenter cooling)** – 8‑K (12/17) posted Q4 results and lifted FY2027 guidance, noting a **“12‑month HBM backlog and ramp to 300‑mm capacity”**.  YTD price ↑ 141% yet forward‑PE remains sub‑10×, keeping it cheap despite the rally.  *Scarcity: hbm*  \n\n- **GEV (gas‑turbine slots / electrons)** – 8‑K (12/17) disclosed **“18‑month turbine order backlog and tighter slot availability”**; the Dec 24 Seeking Alpha piece on the gas‑turbine shortage reinforces near‑term pricing power and a possible deployment trigger as data‑center demand spikes.  *Scarcity: turbines*  \n\n- **CEG (electrons / merchant power)** – 8‑K (12/22) “other material event” announced a **$250 M new solar‑plus‑storage PPA portfolio**, expanding its merchant‑power backlog.  Stock up ≈ 8% YTD; forward PE still >30×, so upside hinges on a scarcity‑driven premium.  *Scarcity: electrons*  \n\n- **MP (rare‑earth‑magnet supply)** – 8‑K (12/17) only reported an executive/board change, but the Dec 8 & Dec 3 transformer‑shortage headlines (affecting magnet demand) and ongoing Chinese RE export controls suggest the **backlog could tighten**; watch for capacity‑expansion filings as a catalyst.  *Scarcity: rare‑earth‑magnets*  \n\n- **LEU (uranium enrichment / HALEU)** – 8‑K (12/07) Reg‑FD disclosed a **DOE contract for 2 M SWU/yr of HALEU through 2029**, extending enrichment capacity into the 2028‑29 scarcity window.  With the market still “crowded,” this contract could be an **exit trigger** if pricing narrows.  *Scarcity: enrichment*  \n\n- **ETN (large power transformers)** – No new filing, but Dec 3/8 headlines flag a **global transformer shortage** (bind 2028‑29, “crowded” pricing).  An increase in order‑book size or a capacity‑expansion filing would be a **near‑term catalyst**; absent that, the stock may stay pressured.  *Scarcity: transformers*  \n\n- **VST (electrons)** – No SEC update; still listed as “high‑priced” scarcity with YTD −9.8% return.  A slowdown in merchant‑power PPAs (e.g., Texas regulatory shifts) could pull price lower, making **VST a potential exit** if the high‑price premium erodes.  *Scarcity: electrons*  \n\n- **LYC (rare‑earth magnets)** – No filing; YTD +31.8% and forward‑PE likely <15×, indicating the rally has **not yet priced in scarcity**.  If Chinese RE export controls tighten further, LYC could see additional upside while remaining cheap on forward multiples.  *Scarcity: rare‑earth‑magnets*  \n\n- **NVX (battery‑grade graphite)** – No filing; YTD +81.6% but forward‑PE still low (~8×).  With medium scarcity and a 2027 bind, the stock may be **over‑run on the upside**; a slowdown in EV‑battery demand would be a trigger to trim.  *Scarcity: graphite*  \n\n- **WOLF (gallium / GaN for radar & EW)** – No filing; YTD +42% and forward‑PE likely sub‑12×.  Medium‑priced scarcity and upcoming GaN radar orders suggest a **catalyst on the horizon**, yet the stock remains **relatively cheap despite recent gains**.  *Scarcity: gallium*  \n\n## Red-team\nHere is the red-team critique of the analyst digest:\n\n*   **MU: Classic Peak-Cycle Valuation Trap.** Calling Micron \"cheap\" at a sub-10x forward P/E after a **+141% YTD run** fundamental misreads memory cycle dynamics. Peak earnings at the height of a supply bind artificially shrink forward P/E multiples right before the cycle turns—this is already heavily priced in, not a bargain.\n*   **MP & CEG: Overstated Significance of Material/Irrelevant Events.** \n    *   MP’s 8-K was *only* a routine executive change, yet the analyst fabricates a backlog catalyst out of unrelated macro headlines. \n    *   CEG’s $250M PPA is trivial (<0.5% of its enterprise value) and completely inadequate to justify holding a >30x forward P/E on utility merchant power.\n*   **ETN & LEU: Contradictory & Flawed Catalyst Logic.** \n    *   Framing LEU’s major DOE multi-year HALEU contract win as an *exit trigger* rather than multi-year revenue validation is logically inverted. \n    *   Claiming ETN needs a *capacity expansion filing* to avoid stock pressure ignores that tight supply allows high-margin pricing power on *existing* footprint without dilutive capex.\n*   **WOLF & NVX: Dubious Financial Multiples.** Claiming NVX (battery graphite) and WOLF (silicon carbide/GaN) carry cheap single-digit or sub-12x forward P/Es relies on unverified earnings assumptions. Both operating in cash-burn heavy/capital-intensive scale-up phases rarely trade on real forward net income—calling them \"cheap on multiples\" is unsupported by their fundamental profiles.\n*   **GEV & LYC: Mistaking Media Hype for Unpriced Scarcity.** Relying on a Seeking Alpha blog post to prove GEV's \"near-term pricing power\" relies on commentary over data. Meanwhile, asserting LYC's +31.8% YTD gain \"has not yet priced in scarcity\" ignores that the market has already aggressively re-rated the stock for that exact thesis.",
   "errors": [
     "SMNEY: no quote from any source",
     "4185.T: no quote from any source",
-    "metrics: composite truncated to 728 bars (deepest member 2762) — shallow ticker NUKZ (731 bars) shrinks the date-intersection; metrics + regime composite run SHORT this scan"
+    "metrics: composite truncated to 729 bars (deepest member 2763) — shallow ticker NUKZ (732 bars) shrinks the date-intersection; metrics + regime composite run SHORT this scan"
   ]
 }

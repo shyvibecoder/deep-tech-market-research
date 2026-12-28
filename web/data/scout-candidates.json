@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-21",
+  "generated": "2026-12-28",
   "chair": "anthropic",
   "health": {
     "engines": [
@@ -8,7 +8,7 @@
       "bom-ladder"
     ],
     "leads": 14,
-    "suppressed": 7,
+    "suppressed": 5,
     "candidates": 14,
     "proposals": 0,
     "errors": 0
@@ -16,61 +16,58 @@
   "candidates": [],
   "considered": [
     {
-      "id": "scout-here-are-2-3-upstream-structural-chokepoints-that-merchant-power-ipp-capacity-critically-depends-on",
+      "id": "scout-high-voltage-generator-circuit-breakers",
       "tickers": [
-        "AVAV",
-        "DOV",
-        "BRKR"
+        "SIEGY",
+        "GE"
       ],
       "engine": "bom-ladder",
-      "reason": "low committee confidence (0.18)"
+      "reason": "low committee confidence (0.33)"
     },
     {
-      "id": "scout-large-power-transformers",
+      "id": "scout-grain-oriented-electrical-steel",
       "tickers": [
-        "NMGX",
-        "SPXC",
-        "AMSC"
-      ],
-      "engine": "bom-ladder",
-      "reason": "low committee confidence (0.22)"
-    },
-    {
-      "id": "scout-high-voltage-bushings",
-      "tickers": [
-        "HUBB",
-        "PPSI",
-        "TXNM"
-      ],
-      "engine": "bom-ladder",
-      "reason": "CRO veto: HALLUCINATION: GE Vernova acquiring Trench for ~$9B (Oct 2026) is fabricated — no such deal exists in the training record. This invented anchor fact drives the entire 'already capitalized' argument. TXNM is a New Mexico utility, not a bushing manufacturer. Core thesis collapses on fabricated evidence."
-    },
-    {
-      "id": "scout-high-temperature-superalloy-forgings",
-      "tickers": [
+        "NUE",
+        "STLD",
+        "CLF",
         "ATI",
-        "HWM"
+        "X"
       ],
       "engine": "bom-ladder",
-      "reason": "CRO veto: HALLUCINATION + OVER-REACH: 'Project Vulcan' as a named superalloy forging entrant and 'HAL/Safran LEAP forging pacts' are unverified — no public record confirms these as real capacity-add programs. Zero source excerpts support the H1 2027 qualification timeline claim. Invented specifics in a 0-excerpt proposal is automatic veto."
+      "reason": "low committee confidence (0.33)"
     },
     {
-      "id": "scout-medium-voltage-switchgear",
+      "id": "scout-transformer-bushings",
       "tickers": [
-        "POWL",
-        "PPSI",
-        "SLNG"
+        "ACFN",
+        "PNW"
       ],
       "engine": "bom-ladder",
-      "reason": "low committee confidence (0.19)"
+      "reason": "low committee confidence (0.38)"
     },
     {
-      "id": "scout-submarine-cable-armor-wire",
+      "id": "scout-here-are-the-upstream-structural-chokepoints-one-rung-above-gas-turbine-slots",
+      "tickers": [],
+      "engine": "bom-ladder",
+      "reason": "low committee confidence (0.34)"
+    },
+    {
+      "id": "scout-single-crystal-turbine-blades",
       "tickers": [
-        "NONE"
+        "HWM",
+        "TDY"
       ],
       "engine": "bom-ladder",
-      "reason": "below threshold after CRO (0.36)"
+      "reason": "low committee confidence (0.16)"
+    },
+    {
+      "id": "scout-electrical-switchgear-medium-high-voltage",
+      "tickers": [
+        "RIOT",
+        "AZZ"
+      ],
+      "engine": "bom-ladder",
+      "reason": "CRO veto: HALLUCINATION: RIOT (Riot Platforms) is a Bitcoin mining company, not an electrical switchgear manufacturer. Citing it as a switchgear equity is a critical misattribution. AZZ Inc. has switchgear-adjacent services but is primarily galvanizing/electrical testing. Neither ticker supports the thesis. Automatic veto."
     }
   ]
 }

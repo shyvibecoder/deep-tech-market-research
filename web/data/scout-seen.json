@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "seen": {
     "scout-hyster-yale-materials-handling-inc-supply-constraint": {
       "status": "rejected",
@@ -34,8 +34,8 @@
     },
     "scout-grain-oriented-electrical-steel": {
       "status": "rejected",
-      "evidence_hash": "*grain-oriented electrical steel**|ati|x",
-      "updated": "2026-12-15"
+      "evidence_hash": "*grain-oriented electrical steel**|ati|clf|nue|stld|x",
+      "updated": "2026-12-28"
     },
     "scout-large-power-transformer-forgings": {
       "status": "rejected",
@@ -44,13 +44,13 @@
     },
     "scout-transformer-bushings": {
       "status": "rejected",
-      "evidence_hash": "*transformer bushings**|abb|acfn|pnw",
-      "updated": "2026-09-28"
+      "evidence_hash": "*transformer bushings**|acfn|pnw",
+      "updated": "2026-12-28"
     },
     "scout-single-crystal-turbine-blades": {
       "status": "rejected",
-      "evidence_hash": "*single-crystal turbine blades**",
-      "updated": "2026-12-15"
+      "evidence_hash": "*single-crystal turbine blades**|hwm|tdy",
+      "updated": "2026-12-28"
     },
     "scout-turbine-grade-nickel-superalloy-forgings": {
       "status": "rejected",
@@ -436,6 +436,21 @@
       "status": "rejected",
       "evidence_hash": "*submarine cable armor wire**|none",
       "updated": "2026-12-21"
+    },
+    "scout-high-voltage-generator-circuit-breakers": {
+      "status": "rejected",
+      "evidence_hash": "*high-voltage generator circuit breakers**|ge|siegy",
+      "updated": "2026-12-28"
+    },
+    "scout-here-are-the-upstream-structural-chokepoints-one-rung-above-gas-turbine-slots": {
+      "status": "rejected",
+      "evidence_hash": "here are the upstream structural chokepoints one rung above gas turbine slots:",
+      "updated": "2026-12-28"
+    },
+    "scout-electrical-switchgear-medium-high-voltage": {
+      "status": "rejected",
+      "evidence_hash": "*electrical switchgear (medium/high voltage)**|azz|riot",
+      "updated": "2026-12-28"
     }
   }
 }
